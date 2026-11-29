@@ -2220,12 +2220,6 @@
     "context_window": 262144
   },
   {
-    "provider": "Kimi",
-    "model": "kimi-k2",
-    "category": "LLM",
-    "context_window": 131072
-  },
-  {
     "provider": "Cognitivecomputations",
     "model": "dolphin-mistral-24b-venice-edition",
     "category": "LLM",
