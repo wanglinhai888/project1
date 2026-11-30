@@ -1213,12 +1213,6 @@
   },
   {
     "provider": "Nvidia",
-    "model": "nemotron-3.5-content-safety",
-    "category": "LLM",
-    "context_window": 131072
-  },
-  {
-    "provider": "Nvidia",
     "model": "nemotron-3-ultra-550b-a55b",
     "category": "LLM",
     "context_window": 262144

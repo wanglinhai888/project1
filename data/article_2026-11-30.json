@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型价格调整，关注最新变动",
+  "meta_description": "今日AI大模型价格变动汇总，包括Z.ai、Nvidia、Deepseek、Alibaba等厂商的模型价格调整情况。",
+  "keywords": "AI大模型, 价格变动, 降价, 涨价, Z.ai, Nvidia, Deepseek, Alibaba",
+  "article": "# AI 大模型价格日报\n\n## 涨价模型\n- **Nvidia nemotron-3.5-lightning**: 输入价从 $0.05 上涨至 $0.07，输出价保持 $0.20。\n- **Deepseek deepseek-v4-flash-latest**: 输入价保持 $0.05，输出价从 $0.14 上涨至 $0.27。\n- **Alibaba qwen3.5-9b**: 输入价从 $0.07 上涨至 $0.08，输出价从 $0.11 上涨至 $0.12。\n\n## 降价模型\n- **Z.ai glm-5.3-flash**: 输入价从 $0.15 降至 $0.10，输出价从 $0.50 降至 $0.34。\n- **Z-Ai glm-latest**: 输入价保持 $0.07，输出价从 $1.40 降至 $1.32。\n- **Nvidia nemotron-3-ultra-550b-a55b**: 输入价从 $0.60 降至 $0.50，输出价从 $2.40 降至 $2.15。\n- **Z.ai glm-4.7**: 输入价从 $0.60 降至 $0.40，输出价从 $2.20 降至 $1.75。\n\n## 新模型\n- 本日报暂无新模型上线信息。\n\n## 行业观察\nAI大模型市场今日价格变动较为活跃，部分模型价格有所调整，反映了市场对性能与成本平衡的不断追求。\n\n[查看实时价格表](https://www.codenav.cn/prices.html)\n\n## 参考资料\n- [Z.ai 官网](https://z.ai/)\n- [Nvidia 官网](https://build.nvidia.com/)\n- [Deepseek 官网](https://api-docs.deepseek.com/quick_start/pricing)\n- [Alibaba 官网](https://help.aliyun.com/zh/model-studio/models)\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日Z.ai的glm-5.3-flash、Z-Ai的glm-latest、Nvidia的nemotron-3-ultra-550b-a55b和Z.ai的glm-4.7模型进行了降价调整。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日Nvidia的nemotron-3.5-lightning和Deepseek的deepseek-v4-flash-latest模型进行了涨价调整。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "本日报暂无新模型上线信息。"
+    },
+    {
+      "q": "数据来源与更新频率是什么？",
+      "a": "数据来源于https://www.codenav.cn，实时更新。"
+    },
+    {
+      "q": "AI大模型价格变动的原因是什么？",
+      "a": "AI大模型价格变动可能由于技术升级、市场竞争、成本优化等因素引起。"
+    }
+  ],
+  "date": "2026-11-30",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
