@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：多款模型价格变动，新模型上线引关注",
+  "meta_description": "今日AI大模型价格变动汇总，包括价格涨跌和新模型上线信息，了解最新AI大模型市场动态。",
+  "keywords": "AI大模型, 价格变动, 涨价, 降价, 新模型, OpenAI, DeepSeek, Z.ai, AWS, MiniMax",
+  "article": "# AI 大模型价格日报：多款模型价格变动，新模型上线引关注\n\n## 今日核心结论\n今日AI大模型市场动态活跃，多款模型价格出现变动，同时有新模型上线，以下是详细情况。\n\n## 涨价\n- OpenAI GPT-5.6-sol-pro 输入价 $4.00 → $5.00，输出价 $20.00 → $30.00\n- OpenAI GPT-5.6-sol-pro:batch 输入价 $2.00 → $2.50，输出价 $10.00 → $15.00\n- OpenAI GPT-5.6-sol 输入价 $4.00 → $5.00，输出价 $20.00 → $30.00\n- OpenAI GPT-5.6-sol:batch 输入价 $2.00 → $2.50，输出价 $10.00 → $15.00\n- Alibaba qwen3.5-9b 输入价 $0.08 → $0.09，输出价 $0.12 → $0.12\n- DeepSeek deepseek-v4-pro 输入价 $0.86 → $0.69，输出价 $1.52 → $1.54\n- DeepSeek deepseek-v4-flash 输入价 $0.09 → $0.12，输出价 $0.18 → $0.17\n- Google gemma-4-26b-a4b-it 输入价 $0.09 → $0.08，输出价 $0.30 → $0.26\n\n## 降价\n- Xiaomi mimo-v2.6-flash-mopd 输入价 $0.50 → $0.25，输出价 $1.00 → $0.50\n- MiniMax minimax-m3.1-flash 输入价 $0.15 → $0.07，输出价 $0.60 → $0.30\n- Deepseek deepseek-pro-latest 输入价 $0.10 → $0.15，输出价 $4.40 → $0.46\n- DeepSeek deepseek-v4.1-flash 输入价 $0.05 → $0.05，输出价 $0.57 → $0.48\n- Tencent hy4-preview 输入价 $0.83 → $0.75，输出价 $2.50 → $2.25\n- Nvidia nemotron-3.5-lightning 输入价 $0.07 → $0.05，输出价 $0.20 → $0.16\n- Meta muse-glimmer-30b 输入价 $0.30 → $0.25，输出价 $1.20 → $1.10\n- Tencent hy3 输入价 $0.13 → $0.08，输出价 $0.53 → $0.33\n- OpenAI gpt-oss-120b 输入价 $0.05 → $0.03，输出价 $0.25 → $0.19\n- DeepSeek deepseek-r1-0528 输入价 $0.50 → $0.50，输出价 $2.18 → $2.15\n\n## 新模型\n- Z.ai glm-5.4\n- AWS ergo-1.0\n\n## 行业观察\n今日AI大模型市场继续活跃，价格变动和新模型上线成为焦点，反映了AI技术的快速发展和市场需求的不断增长。\n\n[查看实时价格表](https://www.codenav.cn/prices.html)",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日多款模型降价，包括Xiaomi mimo-v2.6-flash-mopd、MiniMax minimax-m3.1-flash等。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日涨价模型包括OpenAI GPT-5.6-sol-pro系列、Alibaba qwen3.5-9b等。"
+    },
+    {
+      "q": "有哪些新模型上线？",
+      "a": "今日新上线的模型包括Z.ai glm-5.4和AWS ergo-1.0。"
+    },
+    {
+      "q": "数据来源是什么？",
+      "a": "数据来源于Codenav网站，网址为https://www.codenav.cn/。"
+    },
+    {
+      "q": "数据更新频率是多少？",
+      "a": "数据更新频率为每日更新。"
+    }
+  ],
+  "date": "2026-12-03",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

@@ -1,5 +1,17 @@
 [
   {
+    "provider": "Z.ai",
+    "model": "glm-5.4",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "AWS",
+    "model": "ergo-1.0",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "~Google",
     "model": "gemini-hydrogen-latest",
     "category": "LLM",
@@ -148,12 +160,6 @@
     "model": "qwen4-max",
     "category": "LLM",
     "context_window": 1000000
-  },
-  {
-    "provider": "Inclusionai",
-    "model": "ling-3.2-flash",
-    "category": "LLM",
-    "context_window": 1048576
   },
   {
     "provider": "Google",
@@ -1749,7 +1755,7 @@
     "provider": "Z.ai",
     "model": "glm-4.7",
     "category": "LLM",
-    "context_window": 204800
+    "context_window": 202752
   },
   {
     "provider": "Google",
@@ -2040,12 +2046,6 @@
     "context_window": 262144
   },
   {
-    "provider": "Kimi",
-    "model": "kimi-k2-0905",
-    "category": "LLM",
-    "context_window": 262144
-  },
-  {
     "provider": "Nousresearch",
     "model": "hermes-4-405b",
     "category": "LLM",
@@ -2293,12 +2293,6 @@
   },
   {
     "provider": "OpenAI",
-    "model": "o4-mini:batch",
-    "category": "LLM",
-    "context_window": 200000
-  },
-  {
-    "provider": "OpenAI",
     "model": "gpt-4.1",
     "category": "LLM",
     "context_window": 1047576
@@ -2324,12 +2318,6 @@
   {
     "provider": "OpenAI",
     "model": "gpt-4.1-nano",
-    "category": "LLM",
-    "context_window": 1047576
-  },
-  {
-    "provider": "OpenAI",
-    "model": "gpt-4.1-nano:batch",
     "category": "LLM",
     "context_window": 1047576
   },
@@ -2434,12 +2422,6 @@
     "model": "qwen-plus",
     "category": "LLM",
     "context_window": 1000000
-  },
-  {
-    "provider": "OpenAI",
-    "model": "o3-mini:batch",
-    "category": "LLM",
-    "context_window": 200000
   },
   {
     "provider": "Mistral",
@@ -2626,12 +2608,6 @@
     "model": "mixtral-8x22b-instruct",
     "category": "LLM",
     "context_window": 65536
-  },
-  {
-    "provider": "OpenAI",
-    "model": "gpt-4-turbo:batch",
-    "category": "LLM",
-    "context_window": 128000
   },
   {
     "provider": "Mistral",
