@@ -1,5 +1,11 @@
 [
   {
+    "provider": "MiniMax",
+    "model": "minimax-m4",
+    "category": "LLM",
+    "context_window": 1000000
+  },
+  {
     "provider": "Z.ai",
     "model": "glm-5.4",
     "category": "LLM",
@@ -39,7 +45,7 @@
     "provider": "StepFun",
     "model": "step-5",
     "category": "LLM",
-    "context_window": 1000000
+    "context_window": 1048576
   },
   {
     "provider": "Inclusionai",
@@ -324,6 +330,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "DeepSeek",
+    "model": "deepseek-v4.1-flash-1017:tee",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "Elorian",
     "model": "glimpse",
     "category": "LLM",
@@ -388,12 +400,6 @@
     "model": "muse-wonder",
     "category": "LLM",
     "context_window": 1048576
-  },
-  {
-    "provider": "StepFun",
-    "model": "step-5-preview",
-    "category": "LLM",
-    "context_window": 262144
   },
   {
     "provider": "Anthropic",
@@ -496,12 +502,6 @@
     "model": "aion-3.5",
     "category": "LLM",
     "context_window": 262144
-  },
-  {
-    "provider": "Upstage",
-    "model": "solar-mini4",
-    "category": "LLM",
-    "context_window": 524288
   },
   {
     "provider": "Cohere",
@@ -626,6 +626,12 @@
   {
     "provider": "~Deepseek",
     "model": "deepseek-flash-latest",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "~Deepseek",
+    "model": "deepseek-flash-latest:tee",
     "category": "LLM",
     "context_window": 1048576
   },
@@ -786,6 +792,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "~Z-Ai",
+    "model": "glm-flash-latest:tee",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "Alibaba",
     "model": "qwen3.8-flash",
     "category": "LLM",
@@ -800,6 +812,12 @@
   {
     "provider": "Z.ai",
     "model": "glm-5.3-flash:batch",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "Z.ai",
+    "model": "glm-5.3-flash:tee",
     "category": "LLM",
     "context_window": 1048576
   },
@@ -2200,12 +2218,6 @@
     "model": "dolphin-mistral-24b-venice-edition",
     "category": "LLM",
     "context_window": 128000
-  },
-  {
-    "provider": "Tngtech",
-    "model": "deepseek-r1t2-chimera",
-    "category": "LLM",
-    "context_window": 131072
   },
   {
     "provider": "Morph",
