@@ -199623,8 +199623,8 @@
     "date": "2026-12-04",
     "provider": "Ricursiveai",
     "model": "ripple-65b-preview",
-    "input_price": 0.1,
-    "output_price": 0.3,
+    "input_price": 0.2,
+    "output_price": 0.6,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -199722,8 +199722,8 @@
     "date": "2026-12-04",
     "provider": "MiniMax",
     "model": "minimax-m3.1-flash",
-    "input_price": 0.075,
-    "output_price": 0.3,
+    "input_price": 0.15,
+    "output_price": 0.6,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -199767,7 +199767,7 @@
     "date": "2026-12-04",
     "provider": "Reflection",
     "model": "beam-1.0-501b-a23b",
-    "input_price": 0.3,
+    "input_price": 0.25,
     "output_price": 1.0,
     "currency": "USD",
     "source": "openrouter_api"
@@ -199893,8 +199893,8 @@
     "date": "2026-12-04",
     "provider": "Inclusionai",
     "model": "ling-3.1-flash",
-    "input_price": 0.075,
-    "output_price": 0.225,
+    "input_price": 0.3,
+    "output_price": 0.9,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -200181,7 +200181,7 @@
     "date": "2026-12-04",
     "provider": "~Deepseek",
     "model": "deepseek-pro-latest",
-    "input_price": 0.1188,
+    "input_price": 0.2837,
     "output_price": 4.4,
     "currency": "USD",
     "source": "openrouter_api"
@@ -200424,8 +200424,8 @@
     "date": "2026-12-04",
     "provider": "Tencent",
     "model": "hy4-preview",
-    "input_price": 0.7506,
-    "output_price": 2.2509,
+    "input_price": 0.834,
+    "output_price": 2.501,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -200613,7 +200613,7 @@
     "date": "2026-12-04",
     "provider": "DeepSeek",
     "model": "deepseek-v4-pro-0813",
-    "input_price": 0.1188,
+    "input_price": 0.2837,
     "output_price": 4.4,
     "currency": "USD",
     "source": "openrouter_api"
@@ -200667,8 +200667,8 @@
     "date": "2026-12-04",
     "provider": "Meta",
     "model": "muse-glimmer-30b",
-    "input_price": 0.25,
-    "output_price": 1.1,
+    "input_price": 0.3,
+    "output_price": 1.2,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -200694,8 +200694,8 @@
     "date": "2026-12-04",
     "provider": "~Deepseek",
     "model": "deepseek-v4-flash-latest",
-    "input_price": 0.0449,
-    "output_price": 0.1346,
+    "input_price": 0.0456,
+    "output_price": 0.27,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -200703,7 +200703,7 @@
     "date": "2026-12-04",
     "provider": "DeepSeek",
     "model": "deepseek-v4-flash-0731",
-    "input_price": 0.045,
+    "input_price": 0.0458,
     "output_price": 0.27,
     "currency": "USD",
     "source": "openrouter_api"
@@ -200991,8 +200991,8 @@
     "date": "2026-12-04",
     "provider": "Tencent",
     "model": "hy3",
-    "input_price": 0.0825,
-    "output_price": 0.33,
+    "input_price": 0.132,
+    "output_price": 0.528,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -201342,8 +201342,8 @@
     "date": "2026-12-04",
     "provider": "Alibaba",
     "model": "qwen3.6-35b-a3b",
-    "input_price": 0.116,
-    "output_price": 0.867,
+    "input_price": 0.12,
+    "output_price": 0.9,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -201396,8 +201396,8 @@
     "date": "2026-12-04",
     "provider": "DeepSeek",
     "model": "deepseek-v4-pro",
-    "input_price": 0.6136,
-    "output_price": 1.5086,
+    "input_price": 0.89,
+    "output_price": 1.5069,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -201468,8 +201468,8 @@
     "date": "2026-12-04",
     "provider": "Google",
     "model": "gemma-4-26b-a4b-it",
-    "input_price": 0.0765,
-    "output_price": 0.255,
+    "input_price": 0.09,
+    "output_price": 0.3,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -202089,8 +202089,8 @@
     "date": "2026-12-04",
     "provider": "DeepSeek",
     "model": "deepseek-v3.2",
-    "input_price": 0.26,
-    "output_price": 0.38,
+    "input_price": 0.259,
+    "output_price": 0.8,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -202577,6 +202577,15 @@
     "model": "dolphin-mistral-24b-venice-edition",
     "input_price": 0.2,
     "output_price": 0.9,
+    "currency": "USD",
+    "source": "openrouter_api"
+  },
+  {
+    "date": "2026-12-04",
+    "provider": "Tngtech",
+    "model": "deepseek-r1t2-chimera",
+    "input_price": 1.0,
+    "output_price": 2.625,
     "currency": "USD",
     "source": "openrouter_api"
   },

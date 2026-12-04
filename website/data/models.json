@@ -249,7 +249,7 @@
     "provider": "Ricursiveai",
     "model": "ripple-65b-preview",
     "category": "LLM",
-    "context_window": 1048576
+    "context_window": 131072
   },
   {
     "provider": "Tencent",
@@ -927,7 +927,7 @@
     "provider": "Nvidia",
     "model": "nemotron-3.5-lightning",
     "category": "LLM",
-    "context_window": 1048576
+    "context_window": 262144
   },
   {
     "provider": "Sakana",
@@ -2218,6 +2218,12 @@
     "model": "dolphin-mistral-24b-venice-edition",
     "category": "LLM",
     "context_window": 128000
+  },
+  {
+    "provider": "Tngtech",
+    "model": "deepseek-r1t2-chimera",
+    "category": "LLM",
+    "context_window": 131072
   },
   {
     "provider": "Morph",
