@@ -1,5 +1,11 @@
 [
   {
+    "provider": "Alibaba",
+    "model": "qwen4-35b-a3b",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "MiniMax",
     "model": "minimax-m4",
     "category": "LLM",
@@ -222,6 +228,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "Anthropic",
+    "model": "claude-mythos-5.2",
+    "category": "LLM",
+    "context_window": 1000000
+  },
+  {
     "provider": "Liquid",
     "model": "lfm-3-1.7b",
     "category": "LLM",
@@ -268,6 +280,24 @@
     "model": "glm-5.3-flashx-legal",
     "category": "LLM",
     "context_window": 1048576
+  },
+  {
+    "provider": "OpenAI",
+    "model": "gpt-5.6-cyber",
+    "category": "LLM",
+    "context_window": 400000
+  },
+  {
+    "provider": "Anthropic",
+    "model": "claude-mythos-5",
+    "category": "LLM",
+    "context_window": 1000000
+  },
+  {
+    "provider": "Anthropic",
+    "model": "claude-mythos-5.1",
+    "category": "LLM",
+    "context_window": 1000000
   },
   {
     "provider": "Particle-Ai",
@@ -2520,12 +2550,6 @@
     "context_window": 1024000
   },
   {
-    "provider": "Anthracite-Org",
-    "model": "magnum-v4-72b",
-    "category": "LLM",
-    "context_window": 32768
-  },
-  {
     "provider": "Meta-Llama",
     "model": "llama-3.2-3b-instruct",
     "category": "LLM",
@@ -2646,22 +2670,10 @@
     "context_window": 16385
   },
   {
-    "provider": "Mancer",
-    "model": "weaver",
-    "category": "LLM",
-    "context_window": 8000
-  },
-  {
-    "provider": "Undi95",
-    "model": "remm-slerp-l2-13b",
-    "category": "LLM",
-    "context_window": 6144
-  },
-  {
     "provider": "Gryphe",
     "model": "mythomax-l2-13b",
     "category": "LLM",
-    "context_window": 8192
+    "context_window": 4096
   },
   {
     "provider": "OpenAI",

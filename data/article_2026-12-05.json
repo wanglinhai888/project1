@@ -1,0 +1,27 @@
+{
+  "title": "AI 大模型价格日报：新模型上线与价格变动一览",
+  "meta_description": "今日AI大模型价格变动汇总，包括新模型上线、价格上调和下调情况，了解最新AI大模型动态。",
+  "keywords": "AI大模型, 价格变动, 新模型上线, 降价, 涨价, OpenAI, DeepSeek, Tencent, Alibaba",
+  "article": "# AI 大模型价格日报：新模型上线与价格变动一览\n\n## 今日核心结论\n今日AI大模型市场动态丰富，既有新模型的上线，也有部分模型的价格调整。\n\n## 新模型上线\n- **Alibaba qwen4-35b-a3b**：新模型上线，官网：[Alibaba Model Studio](https://help.aliyun.com/zh/model-studio/models)\n- **Anthropic claude-mythos-5.2**：新模型上线，官网：[Anthropic Pricing](https://www.anthropic.com/pricing)\n- **OpenAI gpt-5.6-cyber**：新模型上线，官网：[OpenAI API Pricing](https://openai.com/api/pricing/)\n- **Anthropic claude-mythos-5**：新模型上线，官网：[Anthropic Pricing](https://www.anthropic.com/pricing)\n- **Anthropic claude-mythos-5.1**：新模型上线，官网：[Anthropic Pricing](https://www.anthropic.com/pricing)\n- **Reflection beam-1.0-501b-a23b**：新模型上线，官网：[Reflection Beam](https://openrouter.ai/models/reflection/beam-1.0-501b-a23b)\n- **Kimi kimi-k2.6**：新模型上线，官网：[Kimi Platform](https://platform.moonshot.cn/)\n\n## 价格上涨\n- **Tencent hy4**：输入价从 $0.42 上涨至 $0.83，输出价从 $1.25 上涨至 $2.50，官网：[Tencent Hunyuan](https://cloud.tencent.com/product/hunyuan)\n- **AWS nova-2-lite-v1**：输入价从 $0.30 上涨至 $0.33，输出价从 $2.50 上涨至 $2.75，官网：[AWS Bedrock](https://aws.amazon.com/bedrock/pricing/)\n- **OpenAI gpt-oss-120b**：输入价从 $0.03 上涨至 $0.09，输出价从 $0.19 上涨至 $0.36，官网：[OpenAI API Pricing](https://openai.com/api/pricing/)\n- **Kimi kimi-k2.6**：输入价从 $0.65 上涨至 $0.95，输出价从 $3.41 上涨至 $4.00，官网：[Kimi Platform](https://platform.moonshot.cn/)\n\n## 价格下降\n- **Deepseek deepseek-pro-latest**：输入价从 $0.28 下降至 $0.13，官网：[Deepseek API](https://api-docs.deepseek.com/quick_start/pricing)\n- **DeepSeek deepseek-v4-pro-0813**：输入价从 $0.28 下降至 $0.13，官网：[Deepseek API](https://api-docs.deepseek.com/quick_start/pricing)\n- **Kimi kimi-k3**：输出价从 $16.00 下降至 $15.90，官网：[Kimi Platform](https://platform.moonshot.cn/)\n- **Alibaba qwen3.6-35b-a3b**：输入价从 $0.12 下降至 $0.10，输出价从 $0.90 下降至 $0.77，官网：[Alibaba Model Studio](https://help.aliyun.com/zh/model-studio/models)\n- **DeepSeek deepseek-v4-pro**：输入价从 $0.89 下降至 $0.45，官网：[Deepseek API](https://api-docs.deepseek.com/quick_start/pricing)\n- **Google gemma-4-26b-a4b-it**：输入价从 $0.09 下降至 $0.07，输出价从 $0.30 下降至 $0.23，官网：[Google AI](https://ai.google.dev/pricing)\n- **Gryphe mythomax-l2-13b**：输入价从 $0.30 下降至 $0.08，输出价从 $0.50 下降至 $0.11，官网：[Hugging Face](https://huggingface.co/Gryphe)\n\n## 行业观察\nAI大模型市场持续活跃，新模型的不断推出和价格的调整反映了技术的快速发展和市场需求的不断变化。\n\n## FAQ\n- **今日哪些模型降价**？\n  - 今日Deepseek deepseek-pro-latest、DeepSeek deepseek-v4-pro-0813、Kimi kimi-k3、Alibaba qwen3.6-35b-a3b、DeepSeek deepseek-v4-pro、Google gemma-4-26b-a4b-it、Gryphe mythomax-l2-13b等模型降价。\n- **今日哪些模型涨价**？\n  - 今日Tencent hy4、AWS nova-2-lite-v1、OpenAI gpt-oss-120b、Kimi kimi-k2.6等模型涨价。\n- **新上线了哪些模型**？\n  - 今日新上线了Alibaba qwen4-35b-a3b、Anthropic claude-mythos-5.2、OpenAI gpt-5.6-cyber、Anthropic claude-mythos-5、Anthropic claude-mythos-5.1、Reflection beam-1.0-501b-a23b、Kimi kimi-k2.6等模型。\n- **数据来源与更新频率**？\n  - 数据来源于Codenav，每日更新。\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日Deepseek deepseek-pro-latest、DeepSeek deepseek-v4-pro-0813、Kimi kimi-k3、Alibaba qwen3.6-35b-a3b、DeepSeek deepseek-v4-pro、Google gemma-4-26b-a4b-it、Gryphe mythomax-l2-13b等模型降价。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日Tencent hy4、AWS nova-2-lite-v1、OpenAI gpt-oss-120b、Kimi kimi-k2.6等模型涨价。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日新上线了Alibaba qwen4-35b-a3b、Anthropic claude-mythos-5.2、OpenAI gpt-5.6-cyber、Anthropic claude-mythos-5、Anthropic claude-mythos-5.1、Reflection beam-1.0-501b-a23b、Kimi kimi-k2.6等模型。"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于Codenav，每日更新。"
+    }
+  ],
+  "date": "2026-12-05",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
