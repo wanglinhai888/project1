@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型价格调整，新模型上线",
+  "meta_description": "今日AI大模型价格变动汇总，部分模型价格上调或下调，新模型ernie-5.5-flash-preview上线。",
+  "keywords": "AI大模型, 价格变动, 日报, Baidu, Deepseek, Z.ai, OpenAI, Google, 价格调整",
+  "article": "# AI 大模型价格日报\n\n## 今日核心结论\n今日AI大模型市场动态，部分模型价格有所调整，同时新模型ernie-5.5-flash-preview上线。\n\n## 涨价\n- **Deepseek deepseek-pro-latest**: 输入价从 $0.13 上涨至 $0.30，输出价保持 $4.40 不变。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **DeepSeek deepseek-v4-pro-0813**: 输入价从 $0.13 上涨至 $0.30，输出价保持 $4.40 不变。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **OpenAI gpt-5.6-sol**: 输入价从 $5.00 上涨至 $5.50，输出价从 $30.00 上涨至 $33.00。[官网](https://openai.com/api/pricing/)\n- **Google gemma-3-27b-it**: 输入价保持 $0.08 不变，输出价从 $0.45 上涨至 $0.16。[官网](https://ai.google.dev/pricing)\n\n## 降价\n- **Z.ai glm-5.3-flash**: 输入价从 $0.23 降至 $0.04，输出价从 $0.75 降至 $0.08。[官网](https://z.ai/)\n\n## 新模型\n- **Baidu ernie-5.5-flash-preview**: 新模型上线。[官网](https://openrouter.ai/models/baidu/ernie-5.5-flash-preview)\n\n## 行业观察\n今日AI大模型市场继续保持活跃，价格调整和新模型上线成为关注焦点，反映出市场对于技术创新和成本控制的持续追求。\n\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日Z.ai的glm-5.3-flash模型降价。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日Deepseek的deepseek-pro-latest、DeepSeek的deepseek-v4-pro-0813、OpenAI的gpt-5.6-sol和Google的gemma-3-27b-it模型涨价。"
+    },
+    {
+      "q": "今日新上线了哪些模型？",
+      "a": "今日Baidu的ernie-5.5-flash-preview模型新上线。"
+    },
+    {
+      "q": "数据来源是什么？",
+      "a": "数据来源于[CodeNav](https://www.codenav.cn)。"
+    },
+    {
+      "q": "数据更新频率是多少？",
+      "a": "数据更新频率为每日。"
+    }
+  ],
+  "date": "2026-12-07",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

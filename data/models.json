@@ -187,6 +187,12 @@
   },
   {
     "provider": "Baidu",
+    "model": "ernie-5.5-flash-preview",
+    "category": "LLM",
+    "context_window": 1024000
+  },
+  {
+    "provider": "Baidu",
     "model": "ernie-light-dt-1.0-intl",
     "category": "LLM",
     "context_window": 1024000
