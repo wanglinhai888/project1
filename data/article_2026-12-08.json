@@ -1,0 +1,27 @@
+{
+  "title": "AI 大模型价格日报：新模型上线与价格变动一览",
+  "meta_description": "今日AI大模型价格动态：部分模型价格上调，部分下调，新模型上线，尽在本日报。",
+  "keywords": "AI大模型, 价格变动, 涨价, 降价, 新模型, Alibaba, Xiaomi, Google, Nvidia, Z.ai",
+  "article": "# AI 大模型价格日报：新模型上线与价格变动一览\n\n## 今日核心结论\n今日AI大模型市场动态活跃，部分模型价格调整，同时有新模型上线。\n\n## 涨价\n- **Inclusionai lingsante-3.1-air-vl**: 输入价从 $0.06 提升至 $0.12，输出价从 $0.18 提升至 $0.36。[官网](https://huggingface.co/inclusionAI)\n- **Xiaomi mimo-v2.6-flash-mopd**: 输入价从 $0.25 提升至 $0.50，输出价从 $0.50 提升至 $1.00。[官网](https://mimo.mi.com/)\n- **Z-Ai glm-flash-latest**: 输入价和输出价均维持 $0.04 和 $0.08。[官网](https://z.ai/)\n- **Z.ai glm-5.3-flash**: 输入价和输出价均维持 $0.04 和 $0.08。[官网](https://z.ai/)\n- **Alibaba qwen3.6-27b**: 输入价维持 $0.25，输出价从 $2.00 提升至 $2.43。[官网](https://help.aliyun.com/zh/model-studio/models)\n\n## 降价\n- **Thinkingmachines inkling-2-mini**: 输入价从 $0.06 降至 $0.02，输出价从 $0.24 降至 $0.10。[官网](https://www.thinkingmachines.ai/)\n- **Nvidia nemotron-3-ultra-550b-a55b**: 输入价从 $0.50 降至 $0.25，输出价从 $2.15 降至 $2.00。[官网](https://build.nvidia.com/)\n- **Alibaba qwen3.6-35b-a3b**: 输入价从 $0.12 降至 $0.11，输出价从 $0.90 降至 $0.83。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **Google gemma-4-26b-a4b-it**: 输入价从 $0.07 降至 $0.04，输出价从 $0.23 降至 $0.16。[官网](https://ai.google.dev/pricing)\n\n## 新模型\n- **Alibaba qwen4-35b-a3b**: 新模型上线。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **Inclusionai lingsante-3.1-air-vl**: 新模型上线。[官网](https://huggingface.co/inclusionAI)\n- **Xiaomi mimo-v2.6-flash-mopd**: 新模型上线。[官网](https://mimo.mi.com/)\n- **Thinkingmachines inkling-2-mini**: 新模型上线。[官网](https://www.thinkingmachines.ai/)\n- **Google gemini-nano-banana-2.1:batch**: 新模型上线。[官网](https://ai.google.dev/pricing)\n- **Google gemini-3.1-flash-lite-image:batch**: 新模型上线。[官网](https://ai.google.dev/pricing)\n- **Z.ai glm-5.2:tee**: 新模型上线。[官网](https://z.ai/)\n- **Z.ai glm-5.1:tee**: 新模型上线。[官网](https://z.ai/)\n- **Google gemma-4-26b-a4b-it:tee**: 新模型上线。[官网](https://ai.google.dev/pricing)\n\n## 行业观察\nAI大模型市场的价格调整和新模型的不断推出，显示出该领域的快速发展和竞争加剧。\n\n[查看实时价格表](https://www.codenav.cn/prices.html)",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日降价的模型包括Thinkingmachines inkling-2-mini、Nvidia nemotron-3-ultra-550b-a55b、Alibaba qwen3.6-35b-a3b 和 Google gemma-4-26b-a4b-it等。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日涨价的模型包括Inclusionai lingsante-3.1-air-vl、Xiaomi mimo-v2.6-flash-mopd、Z-Ai glm-flash-latest、Z.ai glm-5.3-flash 和 Alibaba qwen3.6-27b等。"
+    },
+    {
+      "q": "今日新上线了哪些模型？",
+      "a": "今日新上线的模型包括Alibaba qwen4-35b-a3b、Inclusionai lingsante-3.1-air-vl、Xiaomi mimo-v2.6-flash-mopd、Thinkingmachines inkling-2-mini、Google gemini-nano-banana-2.1:batch、Z.ai glm-5.2:tee、Z.ai glm-5.1:tee 和 Google gemma-4-26b-a4b-it:tee等。"
+    },
+    {
+      "q": "数据来源与更新频率是什么？",
+      "a": "数据来源于Codenav，实时价格表更新。[查看实时价格表](https://www.codenav.cn/prices.html)"
+    }
+  ],
+  "date": "2026-12-08",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

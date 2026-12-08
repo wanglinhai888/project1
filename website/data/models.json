@@ -6,6 +6,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "Alibaba",
+    "model": "qwen4-35b-a3b:tee",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "MiniMax",
     "model": "minimax-m4",
     "category": "LLM",
@@ -90,6 +96,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "Thinkingmachines",
+    "model": "inkling-2-mini:tee",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
     "provider": "Radixark",
     "model": "daisyrose-27b",
     "category": "LLM",
@@ -172,6 +184,12 @@
     "model": "qwen4-max",
     "category": "LLM",
     "context_window": 1000000
+  },
+  {
+    "provider": "Inclusionai",
+    "model": "ling-3.2-flash",
+    "category": "LLM",
+    "context_window": 262144
   },
   {
     "provider": "Google",
@@ -452,6 +470,12 @@
   {
     "provider": "Google",
     "model": "gemini-nano-banana-2.1",
+    "category": "LLM",
+    "context_window": 65536
+  },
+  {
+    "provider": "Google",
+    "model": "gemini-nano-banana-2.1:batch",
     "category": "LLM",
     "context_window": 65536
   },
@@ -963,7 +987,7 @@
     "provider": "Nvidia",
     "model": "nemotron-3.5-lightning",
     "category": "LLM",
-    "context_window": 262144
+    "context_window": 1048576
   },
   {
     "provider": "Sakana",
@@ -1218,6 +1242,12 @@
     "context_window": 65536
   },
   {
+    "provider": "Google",
+    "model": "gemini-3.1-flash-lite-image:batch",
+    "category": "LLM",
+    "context_window": 65536
+  },
+  {
     "provider": "Sakana",
     "model": "fugu-ultra",
     "category": "LLM",
@@ -1238,6 +1268,12 @@
   {
     "provider": "Z.ai",
     "model": "glm-5.2",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "Z.ai",
+    "model": "glm-5.2:tee",
     "category": "LLM",
     "context_window": 1048576
   },
@@ -1512,8 +1548,20 @@
     "context_window": 204800
   },
   {
+    "provider": "Z.ai",
+    "model": "glm-5.1:tee",
+    "category": "LLM",
+    "context_window": 202752
+  },
+  {
     "provider": "Google",
     "model": "gemma-4-26b-a4b-it",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
+    "provider": "Google",
+    "model": "gemma-4-26b-a4b-it:tee",
     "category": "LLM",
     "context_window": 262144
   },
@@ -1968,12 +2016,6 @@
     "context_window": 400000
   },
   {
-    "provider": "AWS",
-    "model": "nova-premier-v1",
-    "category": "LLM",
-    "context_window": 1000000
-  },
-  {
     "provider": "Perplexity",
     "model": "sonar-pro-search",
     "category": "LLM",
@@ -2283,7 +2325,7 @@
     "provider": "Mistral",
     "model": "mistral-small-3.2-24b-instruct",
     "category": "LLM",
-    "context_window": 256000
+    "context_window": 131072
   },
   {
     "provider": "OpenAI",
