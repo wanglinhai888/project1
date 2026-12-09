@@ -1,0 +1,27 @@
+{
+  "title": "AI 大模型价格日报：多款模型价格调整，新模型上线",
+  "meta_description": "今日AI大模型价格变动汇总，包括价格调整和新模型上线信息，覆盖Google、Alibaba、AWS等厂商。",
+  "keywords": "AI大模型, 价格变动, 降价, 涨价, 新模型, Google, Alibaba, AWS",
+  "article": "# AI 大模型价格日报\n\n## 今日核心结论\n今日AI大模型市场多款模型价格调整，部分模型价格下降，同时有多款新模型上线。\n\n## 涨价\n- **Thinkingmachines inkling-2-mini**: 输入价 $0.02 → $0.06，输出价 $0.10 → $0.24\n- **Thinkingmachines inkling-2-mini:tee**: 输入价 $0.03 → $0.02，输出价 $0.10 → $0.10\n- **DeepSeek deepseek-pro-latest**: 输入价 $0.30 → $0.29，输出价 $4.40 → $4.40\n- **Z.ai glm-5.3-flash**: 输入价 $0.04 → $0.04，输出价 $0.08 → $0.18\n- **Nvidia nemotron-3-ultra-550b-a55b**: 输入价 $0.25 → $0.60，输出价 $2.00 → $2.40\n- **Z.ai glm-5.1:tee**: 输入价 $0.85 → $0.94，输出价 $2.75 → $2.95\n- **Google gemma-4-26b-a4b-it**: 输入价 $0.04 → $0.09，输出价 $0.16 → $0.27\n\n## 降价\n- **Alibaba qwen4-35b-a3b**: 输入价 $0.06 → $0.02，输出价 $0.36 → $0.14\n- **DeepSeek deepseek-v4.1-flash**: 输入价 $0.05 → $0.12，输出价 $0.48 → $0.48\n- **Alibaba qwen3.8-flash**: 输入价 $0.15 → $0.11，输出价 $0.47 → $0.38\n- **Alibaba qwen3.7-plus**: 输入价 $0.32 → $0.22，输出价 $1.28 → $0.88\n- **Alibaba qwen3.6-35b-a3b**: 输入价 $0.11 → $0.10，输出价 $0.83 → $0.90\n- **DeepSeek deepseek-v4-flash-0731**: 输入价 $0.06 → $0.05，输出价 $0.18 → $0.27\n- **Alibaba qwen3-235b-a22b-2507**: 输入价 $0.14 → $0.09，输出价 $0.80 → $0.55\n\n## 新模型\n- **Google gemini-nano-banana-3**: [官网](https://ai.google.dev/pricing)\n- **AWS ergo-1.0:tee**: [官网](https://aws.amazon.com/bedrock/pricing/)\n- **Alibaba qwen3.8-27b:tee**: [官网](https://help.aliyun.com/zh/model-studio/models)\n- **Google gemma-4-31b-it:tee**: [官网](https://ai.google.dev/pricing)\n- **Alibaba qwen3.5-27b:tee**: [官网](https://help.aliyun.com/zh/model-studio/models)\n- **Alibaba qwen3.6-27b:tee**: [官网](https://help.aliyun.com/zh/model-studio/models)\n- **Alibaba qwen3-coder-30b-a3b-instruct**: [官网](https://help.aliyun.com/zh/model-studio/models)\n\n## 行业观察\nAI大模型市场持续活跃，价格调整和新模型上线成为常态，反映了市场竞争的激烈和技术的快速发展。\n\n## FAQ\n- **今日哪些模型降价**？\n  - 今日包括Alibaba qwen4-35b-a3b、DeepSeek deepseek-pro-latest等多个模型降价。\n- **新上线了哪些模型**？\n  - 今日新上线了Google gemini-nano-banana-3、AWS ergo-1.0:tee等多个模型。\n- **数据来源与更新频率**？\n  - 数据来源于Codenav，每日更新。\n- **如何获取更多详细信息**？\n  - 请访问[实时价格表](https://www.codenav.cn/prices.html)获取更多详细信息。\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日包括Alibaba qwen4-35b-a3b、DeepSeek deepseek-pro-latest等多个模型降价。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日新上线了Google gemini-nano-banana-3、AWS ergo-1.0:tee等多个模型。"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于Codenav，每日更新。"
+    },
+    {
+      "q": "如何获取更多详细信息？",
+      "a": "请访问[实时价格表](https://www.codenav.cn/prices.html)获取更多详细信息。"
+    }
+  ],
+  "date": "2026-12-09",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

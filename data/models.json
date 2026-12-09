@@ -1,5 +1,11 @@
 [
   {
+    "provider": "Google",
+    "model": "gemini-nano-banana-3",
+    "category": "LLM",
+    "context_window": 131072
+  },
+  {
     "provider": "Alibaba",
     "model": "qwen4-35b-a3b",
     "category": "LLM",
@@ -26,6 +32,12 @@
   {
     "provider": "AWS",
     "model": "ergo-1.0",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "AWS",
+    "model": "ergo-1.0:tee",
     "category": "LLM",
     "context_window": 1048576
   },
@@ -942,6 +954,12 @@
     "context_window": 262144
   },
   {
+    "provider": "Alibaba",
+    "model": "qwen3.8-27b:tee",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
     "provider": "Google",
     "model": "gemini-3.7-flash",
     "category": "LLM",
@@ -1272,12 +1290,6 @@
     "context_window": 1048576
   },
   {
-    "provider": "Z.ai",
-    "model": "glm-5.2:tee",
-    "category": "LLM",
-    "context_window": 1048576
-  },
-  {
     "provider": "Kimi",
     "model": "kimi-k2.7-code",
     "category": "LLM",
@@ -1476,6 +1488,12 @@
     "context_window": 262144
   },
   {
+    "provider": "Alibaba",
+    "model": "qwen3.6-27b:tee",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
     "provider": "OpenAI",
     "model": "gpt-5.5-pro",
     "category": "LLM",
@@ -1570,6 +1588,12 @@
     "model": "gemma-4-31b-it",
     "category": "LLM",
     "context_window": 262144
+  },
+  {
+    "provider": "Google",
+    "model": "gemma-4-31b-it:tee",
+    "category": "LLM",
+    "context_window": 131072
   },
   {
     "provider": "Alibaba",
@@ -1718,6 +1742,12 @@
   {
     "provider": "Alibaba",
     "model": "qwen3.5-27b",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
+    "provider": "Alibaba",
+    "model": "qwen3.5-27b:tee",
     "category": "LLM",
     "context_window": 262144
   },
