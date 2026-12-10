@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型价格波动，关注最新动态",
+  "meta_description": "今日AI大模型价格变动汇总，部分模型价格上调，部分下调，了解最新价格变化。",
+  "keywords": "AI大模型, 价格变动, 涨价, 降价, DeepSeek, Z.ai, Nvidia, Thinkingmachines, Alibaba",
+  "article": "# AI 大模型价格日报\n\n## 涨价\n- **DeepSeek deepseek-v4.1-flash-1017**：输入价 $0.02 → $0.04，输出价 $0.20 → $0.25 [官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Z.ai glm-5.3-flash**：输入价 $0.04 → $0.10，输出价 $0.18 → $0.34 [官网](https://z.ai/)\n- **Thinkingmachines inkling**：输入价 $1.00 → $1.25，输出价 $4.05 → $5.06 [官网](https://www.thinkingmachines.ai/)\n- **Alibaba qwen3.6-35b-a3b**：输入价 $0.10 → $0.12，输出价 $0.90 → $0.87 [官网](https://help.aliyun.com/zh/model-studio/models)\n\n## 降价\n- **Deepseek deepseek-pro-latest**：输入价 $0.29 → $0.14，输出价 $4.40 → $4.40 [官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Z-Ai glm-flash-latest**：输入价 $0.04 → $0.04，输出价 $0.08 → $0.08 [官网](https://z.ai/)\n- **Nvidia nemotron-3.5-lightning**：输入价 $0.06 → $0.03，输出价 $0.16 → $0.10 [官网](https://build.nvidia.com/)\n- **DeepSeek deepseek-v4-pro-0813**：输入价 $0.29 → $0.14，输出价 $4.40 → $4.40 [官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Nvidia nemotron-3-ultra-550b-a55b**：输入价 $0.60 → $0.30，输出价 $2.40 → $1.20 [官网](https://build.nvidia.com/)\n- **DeepSeek deepseek-v4-flash-0731**：输入价 $0.05 → $0.06，输出价 $0.27 → $0.18 [官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **DeepSeek deepseek-v4-pro**：输入价 $0.89 → $0.85，输出价 $1.51 → $1.52 [官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Z.ai glm-5.1**：输入价 $1.40 → $0.94，输出价 $4.40 → $2.95 [官网](https://z.ai/)\n\n## 行业观察\nAI大模型市场持续活跃，价格波动成为常态。关注价格变动有助于了解市场趋势和模型性能。\n\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日Deepseek deepseek-pro-latest、Z-Ai glm-flash-latest、Nvidia nemotron-3.5-lightning等模型降价。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日DeepSeek deepseek-v4.1-flash-1017、Z.ai glm-5.3-flash、Thinkingmachines inkling等模型涨价。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日没有新上线的模型信息。"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于Codenav，实时价格表更新。"
+    },
+    {
+      "q": "如何获取更多详细信息？",
+      "a": "访问[ Codenav 官网](https://www.codenav.cn)获取更多详细信息。"
+    }
+  ],
+  "date": "2026-12-10",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

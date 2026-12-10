@@ -201,7 +201,7 @@
     "provider": "Inclusionai",
     "model": "ling-3.2-flash",
     "category": "LLM",
-    "context_window": 262144
+    "context_window": 1048576
   },
   {
     "provider": "Google",
@@ -850,12 +850,6 @@
     "model": "granite-4.2-8b",
     "category": "LLM",
     "context_window": 131072
-  },
-  {
-    "provider": "Tencent",
-    "model": "hy4-preview",
-    "category": "LLM",
-    "context_window": 1048576
   },
   {
     "provider": "~Z-Ai",
