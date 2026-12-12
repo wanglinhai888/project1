@@ -1,5 +1,17 @@
 [
   {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra",
+    "category": "LLM",
+    "context_window": 1050000
+  },
+  {
+    "provider": "OpenAI",
+    "model": "gpt-6.3-astra:batch",
+    "category": "LLM",
+    "context_window": 1050000
+  },
+  {
     "provider": "Google",
     "model": "gemini-nano-banana-3",
     "category": "LLM",
@@ -201,7 +213,7 @@
     "provider": "Inclusionai",
     "model": "ling-3.2-flash",
     "category": "LLM",
-    "context_window": 1048576
+    "context_window": 262144
   },
   {
     "provider": "Google",
