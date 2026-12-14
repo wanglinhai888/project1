@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型降价，部分涨价，新模型亮相",
+  "meta_description": "今日AI大模型价格变动，部分模型降价，部分涨价，新模型亮相，为您带来最新价格信息。",
+  "keywords": "AI大模型, 价格, 降价, 涨价, 新模型, Moonshotai, Thinkingmachines, Kimi, Reflection, DeepSeek",
+  "article": "# AI 大模型价格日报：部分模型降价，部分涨价，新模型亮相\n\n## 今日核心结论\n今日AI大模型市场部分模型降价，部分模型涨价，同时也有新模型亮相。\n\n## 涨价模型\n- **Thinkingmachines inkling-2-mini**: 输出价从 $0.24 上涨至 $0.30\n- **Alibaba qwen3.8-27b**: 输出价从 $1.96 上涨至 $3.00\n- **Nvidia nemotron-3.5-lightning**: 输出价从 $0.16 下降至 $0.09\n- **Meta muse-glimmer-30b**: 输出价从 $1.20 下降至 $0.90\n- **Alibaba qwen3.7-plus**: 输出价从 $0.88 上涨至 $1.28\n- **Alibaba qwen3.6-35b-a3b**: 输出价从 $0.88 上涨至 $0.90\n- **Alibaba qwen3.6-27b**: 输出价从 $2.43 上涨至 $3.20\n- **Z.ai glm-5.1**: 输出价从 $2.95 上涨至 $4.40\n- **Google gemma-4-26b-a4b-it**: 输出价从 $0.20 上涨至 $0.27\n- **Alibaba qwen3.5-9b**: 输出价从 $0.12 上涨至 $0.12\n- **Alibaba qwen3.5-397b-a17b**: 输出价从 $3.00 上涨至 $3.60\n- **Z.ai glm-4.7**: 输出价从 $1.75 上涨至 $2.20\n\n## 降价模型\n- **Moonshotai kimi-pro-latest**: 输出价从 $8.10 下降至 $8.10\n- **Kimi kimi-k3.1-pro**: 输出价从 $8.10 下降至 $8.10\n- **Reflection beam-1.0-501b-a23b**: 输出价从 $1.00 下降至 $1.00\n- **DeepSeek deepseek-v4.1-flash**: 输出价从 $0.20 上涨至 $0.48\n- **Z-Ai glm-flash-latest**: 输出价从 $0.08 上涨至 $0.08\n- **Nvidia nemotron-3.5-lightning**: 输出价从 $0.05 下降至 $0.02\n- **Meta muse-glimmer-30b**: 输出价从 $0.30 下降至 $0.13\n- **DeepSeek deepseek-v4-pro**: 输出价从 $1.51 下降至 $1.55\n\n## 新模型\n- 新模型信息暂无\n\n## 行业观察\nAI大模型市场持续活跃，价格波动成为常态，厂商们通过调整价格策略来吸引更多用户。\n\n[官网](https://www.codenav.cn)\n[实时价格表](https://www.codenav.cn/prices.html)\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日部分模型降价，包括Moonshotai kimi-pro-latest、Kimi kimi-k3.1-pro等。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日部分模型涨价，包括Thinkingmachines inkling-2-mini、Alibaba qwen3.8-27b等。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日暂无新模型上线信息。"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于 Codenav，实时更新。"
+    },
+    {
+      "q": "AI大模型价格变动的原因是什么？",
+      "a": "AI大模型价格变动可能是由于市场策略调整、技术更新或其他外部因素导致的。"
+    }
+  ],
+  "date": "2026-12-14",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
