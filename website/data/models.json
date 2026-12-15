@@ -1,5 +1,17 @@
 [
   {
+    "provider": "DeepSeek",
+    "model": "deepseek-v4.1-flash-1214",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "DeepSeek",
+    "model": "deepseek-v4.1-flash-1214:batch",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "OpenAI",
     "model": "gpt-6.3-astra",
     "category": "LLM",
@@ -766,12 +778,6 @@
     "model": "fugu-max",
     "category": "LLM",
     "context_window": 1000000
-  },
-  {
-    "provider": "Inclusionai",
-    "model": "ling-3.0-flash-vl",
-    "category": "LLM",
-    "context_window": 131072
   },
   {
     "provider": "DeepSeek",
