@@ -1,5 +1,17 @@
 [
   {
+    "provider": "Juice",
+    "model": "juice-1",
+    "category": "LLM",
+    "context_window": 32000
+  },
+  {
+    "provider": "Alibaba",
+    "model": "qwen3.8-flash-next",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
     "provider": "DeepSeek",
     "model": "deepseek-v4.1-flash-1214",
     "category": "LLM",
@@ -28,6 +40,12 @@
     "model": "gemini-nano-banana-3",
     "category": "LLM",
     "context_window": 131072
+  },
+  {
+    "provider": "Meta",
+    "model": "muse-ember-1.1",
+    "category": "LLM",
+    "context_window": 1048576
   },
   {
     "provider": "Alibaba",

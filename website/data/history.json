@@ -244063,6 +244063,24 @@
   },
   {
     "date": "2026-12-16",
+    "provider": "Juice",
+    "model": "juice-1",
+    "input_price": 4.0,
+    "output_price": 22.0,
+    "currency": "USD",
+    "source": "openrouter_api"
+  },
+  {
+    "date": "2026-12-16",
+    "provider": "Alibaba",
+    "model": "qwen3.8-flash-next",
+    "input_price": 0.15,
+    "output_price": 0.5,
+    "currency": "USD",
+    "source": "openrouter_api"
+  },
+  {
+    "date": "2026-12-16",
     "provider": "DeepSeek",
     "model": "deepseek-v4.1-flash-1214",
     "input_price": 0.15,
@@ -244103,6 +244121,15 @@
     "model": "gemini-nano-banana-3",
     "input_price": 1.5,
     "output_price": 7.5,
+    "currency": "USD",
+    "source": "openrouter_api"
+  },
+  {
+    "date": "2026-12-16",
+    "provider": "Meta",
+    "model": "muse-ember-1.1",
+    "input_price": 0.07,
+    "output_price": 0.35,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -244227,8 +244254,8 @@
     "date": "2026-12-16",
     "provider": "Upstage",
     "model": "solar-mini-4-5",
-    "input_price": 0.01,
-    "output_price": 0.04,
+    "input_price": 0.03,
+    "output_price": 0.12,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -244461,8 +244488,8 @@
     "date": "2026-12-16",
     "provider": "Thinkingmachines",
     "model": "inkling-2-small",
-    "input_price": 0.3,
-    "output_price": 1.0,
+    "input_price": 0.15,
+    "output_price": 0.5,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -244668,8 +244695,8 @@
     "date": "2026-12-16",
     "provider": "MiniMax",
     "model": "minimax-m3.1-flash",
-    "input_price": 0.075,
-    "output_price": 0.3,
+    "input_price": 0.15,
+    "output_price": 0.6,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -244677,8 +244704,8 @@
     "date": "2026-12-16",
     "provider": "DeepSeek",
     "model": "deepseek-v4.1-flash-1017",
-    "input_price": 0.036,
-    "output_price": 0.5,
+    "input_price": 0.045,
+    "output_price": 0.25,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -245136,8 +245163,8 @@
     "date": "2026-12-16",
     "provider": "~Deepseek",
     "model": "deepseek-pro-latest",
-    "input_price": 0.55,
-    "output_price": 2.0,
+    "input_price": 0.66,
+    "output_price": 1.98,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -245559,8 +245586,8 @@
     "date": "2026-12-16",
     "provider": "DeepSeek",
     "model": "deepseek-v4-pro-0813",
-    "input_price": 0.55,
-    "output_price": 2.0,
+    "input_price": 0.66,
+    "output_price": 1.98,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -246351,8 +246378,8 @@
     "date": "2026-12-16",
     "provider": "DeepSeek",
     "model": "deepseek-v4-pro",
-    "input_price": 0.7961,
-    "output_price": 1.5652,
+    "input_price": 0.8882,
+    "output_price": 1.5082,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -246675,7 +246702,7 @@
     "date": "2026-12-16",
     "provider": "Alibaba",
     "model": "qwen3.5-35b-a3b",
-    "input_price": 0.14,
+    "input_price": 0.15,
     "output_price": 1.0,
     "currency": "USD",
     "source": "openrouter_api"
@@ -247071,8 +247098,8 @@
     "date": "2026-12-16",
     "provider": "DeepSeek",
     "model": "deepseek-v3.2",
-    "input_price": 0.26,
-    "output_price": 0.38,
+    "input_price": 0.28,
+    "output_price": 0.42,
     "currency": "USD",
     "source": "openrouter_api"
   },
@@ -247827,8 +247854,8 @@
     "date": "2026-12-16",
     "provider": "DeepSeek",
     "model": "deepseek-chat",
-    "input_price": 0.32,
-    "output_price": 0.89,
+    "input_price": 0.2574,
+    "output_price": 1.0287,
     "currency": "USD",
     "source": "openrouter_api"
   },
