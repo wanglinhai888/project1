@@ -1,0 +1,27 @@
+{
+  "title": "AI 大模型价格日报：多款模型价格调整，新模型上线",
+  "meta_description": "今日AI大模型价格变动汇总，包括价格调整和新模型上线信息，覆盖Mistral、DeepSeek、Alibaba、AWS等厂商。",
+  "keywords": "AI大模型, 价格变动, 降价, 涨价, 新模型, Mistral, DeepSeek, Alibaba, AWS",
+  "article": "# AI 大模型价格日报：多款模型价格调整，新模型上线\n\n## 今日核心结论\n今日AI大模型市场动态活跃，多款模型价格调整，同时有新模型上线。\n\n## 涨价\n- **Mistral mistral-5-nano**：新模型上线，官网：[Mistral Pricing](https://mistral.ai/products/pricing)\n- **AWS ergo-1.0:tee**：输入价 $0.64 → $0.85，输出价 $1.99 → $2.65，官网：[AWS Bedrock Pricing](https://aws.amazon.com/bedrock/pricing/)\n- **Radixark daisyrose-27b**：输入价 $0.15 → $0.20，输出价 $1.88 → $2.50，官网：[Radixark Models](https://openrouter.ai/models/radixark/daisyrose-27b)\n- **Kimi kimi-k3.1-pro**：新模型上线，官网：[Moonshotai Platform](https://platform.moonshot.cn/)\n- **DeepSeek deepseek-v4.1-flash-1017**：输入价 $0.04 → $0.10，输出价 $0.25 → $0.40，官网：[DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)\n- **Deepseek deepseek-pro-latest**：输入价 $0.66 → $1.32，输出价 $1.98 → $3.96，官网：[DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)\n- **Deepseek deepseek-flash-latest:tee**：输入价 $0.30 → $0.60，输出价 $1.20 → $1.45，官网：[DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)\n- **Alibaba qwen3.8-27b**：输出价 $1.50 → $1.35，官网：[Alibaba Model Studio](https://help.aliyun.com/zh/model-studio/models)\n- **DeepSeek deepseek-v4-pro-0813**：输入价 $0.66 → $1.32，输出价 $1.98 → $3.96，官网：[DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)\n- **Google gemma-4-31b-it:tee**：输入价 $0.10 → $0.12，输出价 $0.30 → $0.37，官网：[Google AI Pricing](https://ai.google.dev/pricing)\n- **Alibaba qwen3.5-9b**：输入价 $0.07 → $0.09，输出价 $0.10 → $0.12，官网：[Alibaba Model Studio](https://help.aliyun.com/zh/model-studio/models)\n- **Alibaba qwen3.5-27b:tee**：输入价 $0.18 → $0.23，输出价 $1.50 → $1.88，官网：[Alibaba Model Studio](https://help.aliyun.com/zh/model-studio/models)\n- **Z.ai glm-4.7**：输入价 $0.40 → $0.60，输出价 $1.75 → $2.20，官网：[Z.ai](https://z.ai/)\n\n## 降价\n- **Mistral mistral-5-flash**：新模型上线，官网：[Mistral Pricing](https://mistral.ai/products/pricing)\n- **Moonshotai kimi-pro-latest**：输入价 $0.21 → $0.21，输出价 $8.10 → $8.10，官网：[Moonshotai Platform](https://platform.moonshot.cn/)\n- **Thinkingmachines inkling-2-mini**：输入价 $0.07 → $0.06，输出价 $0.30 → $0.24，官网：[Thinkingmachines](https://www.thinkingmachines.ai/)\n- **Reflection beam-1.0-501b-a23b**：输入价 $0.26 → $0.12，输出价 $1.00 → $0.40，官网：[Reflection Models](https://openrouter.ai/models/reflection/beam-1.0-501b-a23b)\n- **Deepseek deepseek-v3.2**：输入价 $0.28 → $0.26，输出价 $0.42 → $0.38，官网：[DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)\n- **Deepseek deepseek-chat**：输入价 $0.26 → $0.32，输出价 $1.03 → $0.89，官网：[DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)\n\n## 新模型\n- **Mistral mistral-5-flash**：新模型上线，官网：[Mistral Pricing](https://mistral.ai/products/pricing)\n- **DeepSeek deepseek-v4.1-flash-1214:tee**：新模型上线，官网：[DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing)\n- **Kimi kimi-k3.1-pro**：新模型上线，官网：[Moonshotai Platform](https://platform.moonshot.cn/)\n\n## 行业观察\nAI大模型市场持续活跃，价格调整和新模型上线成为常态，反映了行业快速发展的态势。\n\n## 参考资料\n- [站点](https://www.codenav.cn)\n- [实时价格表](https://www.codenav.cn/prices.html)\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日降价的模型包括Mistral mistral-5-flash、Moonshotai kimi-pro-latest、Thinkingmachines inkling-2-mini等。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日涨价的模型包括AWS ergo-1.0:tee、Radixark daisyrose-27b、Kimi kimi-k3.1-pro等。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "新上线的模型包括Mistral mistral-5-nano、DeepSeek deepseek-v4.1-flash-1214:tee、Kimi kimi-k3.1-pro等。"
+    },
+    {
+      "q": "数据来源与更新频率是什么？",
+      "a": "数据来源于Codenav，实时价格表更新频率不定。"
+    }
+  ],
+  "date": "2026-12-18",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
