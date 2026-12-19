@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：多款模型价格调整，新模型上线",
+  "meta_description": "今日AI大模型价格变动汇总，包括价格调整和新模型上线信息，覆盖Google、DeepSeek、AWS等厂商。",
+  "keywords": "AI大模型, 价格变动, 降价, 涨价, 新模型, Google, DeepSeek, AWS, Thinkingmachines, OpenAI",
+  "article": "# AI 大模型价格日报：多款模型价格调整，新模型上线\n\n## 今日核心结论\n今日AI大模型市场动态活跃，多款模型价格调整，同时有新模型上线。\n\n## 涨价\n- **DeepSeek deepseek-v4.1-flash-1214**: 输出价从 $0.46 上涨至 $0.60\n- **DeepSeek deepseek-v4.1-flash-1214:batch**: 输出价从 $0.15 上涨至 $0.19\n- **Thinkingmachines inkling-2-mini**: 输出价从 $0.24 上涨至 $0.10\n- **Thinkingmachines inkling-2-mini:tee**: 输出价从 $0.10 上涨至 $0.24\n- **Alibaba qwen3.8-27b**: 输出价从 $1.35 上涨至 $1.96\n- **Alibaba qwen3.8-27b:tee**: 输出价从 $1.25 上涨至 $1.56\n- **Alibaba qwen3.6-27b**: 输出价从 $3.20 上涨至 $3.20\n- **Alibaba qwen3.6-27b:tee**: 输出价从 $2.43 上涨至 $3.04\n- **DeepSeek deepseek-v4-pro**: 输出价从 $1.51 上涨至 $1.51\n- **Google gemma-3-27b-it**: 输出价从 $0.16 上涨至 $0.45\n\n## 降价\n- **DeepSeek deepseek-v4.1-flash-1214**: 输入价 $0.60 降至 $0.55，输出价 $1.45 降至 $1.40\n- **AWS ergo-1.0**: 输入价 $1.00 降至 $0.78，输出价 $3.00 降至 $2.34\n- **Thinkingmachines inkling-2-mini**: 输入价 $0.06 降至 $0.02，输出价 $0.24 降至 $0.10\n- **Thinkingmachines inkling-2-mini:tee**: 输入价 $0.02 降至 $0.06，输出价 $0.10 降至 $0.24\n- **Deepseek deepseek-pro-latest**: 输入价 $1.32 降至 $0.66，输出价 $3.96 降至 $1.98\n- **Deepseek deepseek-flash-latest**: 输入价 $0.03 降至 $0.03，输出价 $0.46 降至 $0.60\n- **Deepseek deepseek-flash-latest:tee**: 输入价 $0.60 降至 $0.55，输出价 $1.45 降至 $1.40\n- **Z-Ai glm-flash-latest**: 输入价 $0.07 降至 $0.04，输出价 $0.24 降至 $0.18\n- **Z.ai glm-5.3-flash**: 输入价 $0.07 降至 $0.04，输出价 $0.24 降至 $0.18\n- **Alibaba qwen3.6-35b-a3b**: 输入价 $0.12 降至 $0.12，输出价 $0.90 降至 $0.88\n- **Nvidia nemotron-3.5-lightning**: 输入价 $0.03 降至 $0.02，输出价 $0.15 降至 $0.10\n- **Meta muse-glimmer-30b**: 输入价 $0.13 降至 $0.30，输出价 $0.90 降至 $1.20\n- **Alibaba qwen3.6-27b**: 输入价 $0.32 降至 $0.45，输出价 $3.20 降至 $3.20\n- **Alibaba qwen3.6-27b:tee**: 输入价 $0.25 降至 $0.31，输出价 $2.43 降至 $3.04\n- **Z.ai glm-5.1**: 输入价 $1.40 降至 $0.94，输出价 $4.40 降至 $2.95\n- **Z.ai glm-5**: 输入价 $1.00 降至 $0.60，输出价 $3.20 降至 $1.92\n- **Z.ai glm-4.7**: 输入价 $0.60 降至 $0.40，输出价 $2.20 降至 $1.75\n- **OpenAI gpt-oss-120b**: 输入价 $0.09 降至 $0.04，输出价 $0.36 降至 $0.17\n- **Google gemma-4-26b-a4b-it**: 输入价 $0.08 降至 $0.06，输出价 $0.23 降至 $0.17\n- **Google gemma-4-31b-it:tee**: 输入价 $0.12 降至 $0.10，输出价 $0.37 降至 $0.30\n\n## 新模型\n- **Google gemini-helium-latest**: 新模型上线\n- **Google gemini-helium**: 新模型上线\n- **Google gemini-helium:batch**: 新模型上线\n- **Nex-Agi nex-ic**: 新模型上线\n- **AWS ergo-1.0:batch**: 新模型上线\n- **Kimi kimi-k3:tee**: 新模型上线\n- **Moonshotai kimi-latest:tee**: 新模型上线\n\n## 行业观察\nAI大模型市场持续活跃，价格调整和新模型上线成为常态，厂商们通过不断优化模型性能和调整定价策略来争夺市场份额。\n\n[官网](https://www.codenav.cn)\n[实时价格表](https://www.codenav.cn/prices.html)",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日有多款模型降价，包括DeepSeek、AWS、Thinkingmachines、Z.ai、Meta、Nvidia、OpenAI和Google的多个模型。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日新上线的模型包括Google的gemini-helium系列、Nex-Agi的nex-ic、AWS的ergo-1.0系列、Kimi的kimi-k3:tee和Moonshotai的kimi-latest:tee。"
+    },
+    {
+      "q": "数据来源与更新频率是什么？",
+      "a": "数据来源于Codenav，实时价格表更新频率为每日。"
+    },
+    {
+      "q": "哪些模型的价格上涨了？",
+      "a": "今日价格上涨的模型包括DeepSeek的deepseek-v4.1-flash-1214系列、Thinkingmachines的inkling-2-mini系列、Alibaba的qwen3.8-27b系列、DeepSeek的deepseek-v4-pro系列和Google的gemma-3-27b-it。"
+    },
+    {
+      "q": "AI大模型市场的价格趋势如何？",
+      "a": "AI大模型市场的价格趋势表明，厂商们通过优化模型性能和调整定价策略来争夺市场份额，价格调整和新模型上线成为常态。"
+    }
+  ],
+  "date": "2026-12-19",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
