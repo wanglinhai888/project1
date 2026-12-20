@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：新模型上线与价格变动一览",
+  "meta_description": "今日AI大模型价格变动日报，包括新模型上线和价格涨跌信息，全面了解AI大模型市场动态。",
+  "keywords": "AI大模型, 价格变动, 日报, 涨价, 降价, 新模型, Prime-Intellect, Meta, DeepSeek, Alibaba, Kimi",
+  "article": "# AI 大模型价格日报：新模型上线与价格变动一览\n\n## 今日核心结论\n今日AI大模型市场迎来新模型上线，同时部分模型价格出现变动，以下是详细情况。\n\n## 新模型上线\n- **Prime-Intellect intellect-4**：新模型上线，官网：[Prime-Intellect intellect-4](https://openrouter.ai/models/prime-intellect/intellect-4)\n- **Meta muse-glimmer-1.5**：新模型上线，官网：[Meta muse-glimmer-1.5](https://www.llama.com/)\n- **Alibaba qwen4-35b-a3b:batch**：新模型上线，官网：[Alibaba qwen4-35b-a3b:batch](https://help.aliyun.com/zh/model-studio/models)\n\n## 价格变动\n- **DeepSeek deepseek-v4.1-flash-1214:batch**：价格下调，输入价 $0.05 → $0.05，输出价 $0.19 → $0.15，官网：[DeepSeek deepseek-v4.1-flash-1214:batch](https://api-docs.deepseek.com/quick_start/pricing)\n- **DeepSeek deepseek-v4.1-flash-1017**：价格下调，输入价 $0.10 → $0.10，输出价 $0.40 → $0.29，官网：[DeepSeek deepseek-v4.1-flash-1017](https://api-docs.deepseek.com/quick_start/pricing)\n- **Alibaba qwen3.5-35b-a3b**：价格上调，输入价 $0.07 → $0.15，输出价 $0.75 → $1.00，官网：[Alibaba qwen3.5-35b-a3b](https://help.aliyun.com/zh/model-studio/models)\n- **Kimi kimi-k2.5**：价格上调，输入价 $0.50 → $0.60，输出价 $2.50 → $3.00，官网：[Kimi kimi-k2.5](https://platform.moonshot.cn/)\n- **DeepSeek deepseek-chat**：价格下调，输入价 $0.32 → $0.26，输出价 $0.89 → $1.03，官网：[DeepSeek deepseek-chat](https://api-docs.deepseek.com/quick_start/pricing)\n\n## 行业观察\nAI大模型市场持续活跃，新模型的不断推出和价格的调整反映了市场的竞争态势，用户在选择模型时需要综合考虑性能、价格和更新频率等因素。\n\n[查看实时价格表](https://www.codenav.cn/prices.html)\n\n[返回 Codenav 站点](https://www.codenav.cn)\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日DeepSeek的deepseek-v4.1-flash-1214:batch、deepseek-v4.1-flash-1017和DeepSeek deepseek-chat模型降价。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日Alibaba的qwen3.5-35b-a3b和Kimi的kimi-k2.5模型涨价。"
+    },
+    {
+      "q": "今日有哪些新模型上线？",
+      "a": "今日Prime-Intellect的intellect-4、Meta的muse-glimmer-1.5和Alibaba的qwen4-35b-a3b模型上线。"
+    },
+    {
+      "q": "数据来源是什么？",
+      "a": "数据来源于Codenav站点，具体链接为[https://www.codenav.cn/prices.html](https://www.codenav.cn/prices.html)。"
+    },
+    {
+      "q": "数据更新频率是多少？",
+      "a": "数据更新频率未知，请关注Codenav站点的最新信息。"
+    }
+  ],
+  "date": "2026-12-20",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

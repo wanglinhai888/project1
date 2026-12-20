@@ -1,5 +1,17 @@
 [
   {
+    "provider": "Prime-Intellect",
+    "model": "intellect-4",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "Meta",
+    "model": "muse-glimmer-1.5",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "~Google",
     "model": "gemini-helium-latest",
     "category": "LLM",
@@ -86,6 +98,12 @@
   {
     "provider": "Alibaba",
     "model": "qwen4-35b-a3b",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "Alibaba",
+    "model": "qwen4-35b-a3b:batch",
     "category": "LLM",
     "context_window": 1048576
   },
