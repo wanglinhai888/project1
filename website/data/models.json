@@ -342,6 +342,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "Thinkingmachines",
+    "model": "inkling-2-small:tee",
+    "category": "LLM",
+    "context_window": 524288
+  },
+  {
     "provider": "Anthropic",
     "model": "claude-fable-5.2",
     "category": "LLM",

@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：多款模型价格变动，新模型上线",
+  "meta_description": "今日AI大模型价格变动汇总，包括DeepSeek、AWS、Thinkingmachines等厂商的模型价格调整，以及新模型inkling-2-small的上线。",
+  "keywords": "DeepSeek, AWS, Thinkingmachines, 价格变动, 新模型, AI大模型",
+  "article": "# AI 大模型价格日报\n\n## 今日核心结论\n今日AI大模型市场多款模型价格发生变动，包括涨价和降价，同时有新模型上线。\n\n## 涨价\n- **DeepSeek deepseek-v4.1-flash-1214**: 输出价从 $0.60 上涨至 $0.35。\n- **DeepSeek deepseek-v4.1-flash-1214:batch**: 输出价从 $0.15 上涨至 $0.19。\n- **AWS ergo-1.0**: 输入价从 $0.78 上涨至 $1.00，输出价从 $2.34 上涨至 $3.00。\n- **Deepseek deepseek-pro-latest**: 输入价从 $0.66 上涨至 $1.32，输出价从 $1.98 上涨至 $3.96。\n- **DeepSeek deepseek-v4.1-flash**: 输出价从 $0.48 上涨至 $0.59。\n- **DeepSeek deepseek-v4-pro-0813**: 输入价从 $0.66 上涨至 $1.32，输出价从 $1.98 上涨至 $3.96。\n- **Nvidia nemotron-3.5-lightning**: 输入价从 $0.02 上涨至 $0.03。\n- **Z.ai glm-5.1**: 输入价从 $0.94 上涨至 $0.97，输出价从 $2.95 上涨至 $3.04。\n- **Z.ai glm-5.1:tee**: 输入价从 $0.94 上涨至 $1.25，输出价从 $2.95 上涨至 $4.00。\n- **Alibaba qwen3-235b-a22b-2507**: 输入价从 $0.09 上涨至 $0.14，输出价从 $0.55 上涨至 $0.80。\n\n## 降价\n- **DeepSeek deepseek-v4.1-flash-1214**: 输入价保持不变。\n- **Deepseek deepseek-flash-latest**: 输入价保持不变，输出价从 $0.60 下降至 $0.35。\n- **Alibaba qwen3.8-27b:tee**: 输入价从 $0.07 下降至 $0.04，输出价从 $1.56 下降至 $1.25。\n- **Alibaba qwen3.6-35b-a3b**: 输入价从 $0.12 下降至 $0.11，输出价从 $0.88 下降至 $0.83。\n- **Alibaba qwen3.5-9b**: 输入价从 $0.09 下降至 $0.07，输出价从 $0.12 下降至 $0.11。\n- **Alibaba qwen3.5-35b-a3b**: 输入价从 $0.15 下降至 $0.07，输出价从 $1.00 下降至 $0.75。\n- **Google gemma-3-27b-it**: 输入价保持不变，输出价从 $0.45 下降至 $0.16。\n\n## 新模型\n- **Thinkingmachines inkling-2-small:tee**: 新模型上线。\n\n## 行业观察\n今日AI大模型市场活跃，价格变动频繁，新模型的上线也预示着市场竞争的加剧。\n\n[官网](https://www.codenav.cn) | [实时价格表](https://www.codenav.cn/prices.html)\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日DeepSeek、AWS、Alibaba等厂商的多款模型降价，具体包括deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1214:batch、ergo-1.0等。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日DeepSeek、AWS、Nvidia等厂商的多款模型涨价，具体包括deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1214:batch、ergo-1.0等。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日新上线了Thinkingmachines的inkling-2-small模型。"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于Codenav，实时价格表每日更新。"
+    },
+    {
+      "q": "官网如何访问？",
+      "a": "官网可通过[这里](https://www.codenav.cn)访问，实时价格表可通过[这里](https://www.codenav.cn/prices.html)查看。"
+    }
+  ],
+  "date": "2026-12-21",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
