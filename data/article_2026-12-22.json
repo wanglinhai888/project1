@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：多款模型价格调整，新模型接连上线",
+  "meta_description": "今日AI大模型价格变动汇总，包括降价、涨价和新模型上线信息，覆盖OpenAI、Anthropic、DeepSeek等厂商。",
+  "keywords": "OpenAI, Anthropic, DeepSeek, AI 大模型, 价格, 降价, 涨价, 新模型",
+  "article": "# AI 大模型价格日报\n\n## 今日核心结论\n今日AI大模型市场多款模型价格调整，包括降价、涨价和新模型上线，以下为详细变动信息。\n\n## 涨价\n- OpenAI GPT-6.2-cyber 新模型上线\n- Anthropic claude-opus-5.6 新模型上线\n- Anthropic claude-sonnet-5.6 新模型上线\n- Subquadratic subq-savant-1.5 新模型上线\n- DeepSeek deepseek-v4.1-flash-1214 输入价 $0.03 → $0.03，输出价 $0.35 → $0.46\n- DeepSeek deepseek-v4.1-flash-1214:batch 输入价 $0.04 → $0.04，输出价 $0.19 → $0.20\n- AWS ergo-1.0:batch 输入价 $0.50 → $0.45，输出价 $1.50 → $1.35\n- ~Moonshotai kimi-pro-latest 输入价 $0.21 → $0.23，输出价 $8.10 → $8.99\n- ~Moonshotai kimi-pro-latest:tee 新模型上线\n- Kimi kimi-k3.1-pro 输入价 $0.21 → $0.23，输出价 $8.10 → $8.99\n- Kimi kimi-k3.1-pro:tee 新模型上线\n- ~Deepseek deepseek-pro-latest 输入价 $1.32 → $0.66，输出价 $3.96 → $1.98\n- ~Deepseek deepseek-flash-latest 输入价 $0.03 → $0.03，输出价 $0.35 → $0.46\n- ~Z-Ai glm-flash-latest 输入价 $0.04 → $0.11，输出价 $0.18 → $0.60\n- Z.ai glm-5.3-flash 输入价 $0.04 → $0.11，输出价 $0.18 → $0.60\n- ~Z-Ai glm-latest:tee 新模型上线\n- Z.ai glm-5.3 输入价 $0.07 → $0.08，输出价 $1.40 → $1.55\n- Z.ai glm-5.3:tee 新模型上线\n- DeepSeek deepseek-v4-pro-0813 输入价 $1.32 → $0.66，输出价 $3.96 → $1.98\n- Alibaba qwen3.6-35b-a3b 输入价 $0.11 → $0.12，输出价 $0.83 → $0.90\n- Google gemma-4-26b-a4b-it 输入价 $0.06 → $0.06，输出价 $0.17 → $0.19\n- Alibaba qwen3.5-9b 输入价 $0.07 → $0.09，输出价 $0.11 → $0.12\n- OpenAI gpt-oss-120b 输入价 $0.04 → $0.09，输出价 $0.17 → $0.36\n- Cognitivecomputations dolphin-mistral-24b-venice-edition 输入价 $0.20 → $0.10，输出价 $0.90 → $0.45\n- Google gemma-3-4b-it 输入价 $0.05 → $0.04，输出价 $0.10 → $0.05\n\n## 降价\n- ~Deepseek deepseek-pro-latest 输入价 $1.32 → $0.66，输出价 $3.96 → $1.98\n\n## 新模型\n- OpenAI GPT-6.2-cyber\n- Anthropic claude-opus-5.6\n- Anthropic claude-sonnet-5.6\n- Subquadratic subq-savant-1.5\n- ~Moonshotai kimi-pro-latest:tee\n- Kimi kimi-k3.1-pro:tee\n- ~Z-Ai glm-latest:tee\n- Z.ai glm-5.3:tee\n\n## 行业观察\n今日AI大模型市场活跃，多款模型价格调整和新模型上线表明行业竞争加剧，用户将获得更多选择和更优的价格。\n\n[官网](https://www.codenav.cn)\n[实时价格表](https://www.codenav.cn/prices.html)",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日包括Deepseek deepseek-pro-latest等多个模型降价。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日包括OpenAI GPT-6.2-cyber等多个模型涨价。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日新上线了OpenAI GPT-6.2-cyber等多个模型。"
+    },
+    {
+      "q": "数据来源与更新频率是什么？",
+      "a": "数据来源于Codenav，实时更新。"
+    },
+    {
+      "q": "价格变动是否会影响模型性能？",
+      "a": "价格变动通常不会直接影响模型性能，但可能影响用户的使用决策。"
+    }
+  ],
+  "date": "2026-12-22",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

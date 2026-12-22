@@ -1,5 +1,29 @@
 [
   {
+    "provider": "OpenAI",
+    "model": "gpt-6.2-cyber",
+    "category": "LLM",
+    "context_window": 1050000
+  },
+  {
+    "provider": "Anthropic",
+    "model": "claude-opus-5.6",
+    "category": "LLM",
+    "context_window": 1000000
+  },
+  {
+    "provider": "Anthropic",
+    "model": "claude-sonnet-5.6",
+    "category": "LLM",
+    "context_window": 1000000
+  },
+  {
+    "provider": "Subquadratic",
+    "model": "subq-savant-1.5",
+    "category": "LLM",
+    "context_window": 4194304
+  },
+  {
     "provider": "Prime-Intellect",
     "model": "intellect-4",
     "category": "LLM",
@@ -158,6 +182,12 @@
   {
     "provider": "~Moonshotai",
     "model": "kimi-pro-latest",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "~Moonshotai",
+    "model": "kimi-pro-latest:tee",
     "category": "LLM",
     "context_window": 1048576
   },
@@ -476,6 +506,12 @@
   {
     "provider": "Kimi",
     "model": "kimi-k3.1-pro:batch",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "Kimi",
+    "model": "kimi-k3.1-pro:tee",
     "category": "LLM",
     "context_window": 1048576
   },
@@ -1002,6 +1038,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "~Z-Ai",
+    "model": "glm-latest:tee",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "Tencent",
     "model": "hy-mt2-7b",
     "category": "LLM",
@@ -1016,6 +1058,12 @@
   {
     "provider": "Z.ai",
     "model": "glm-5.3:batch",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
+    "provider": "Z.ai",
+    "model": "glm-5.3:tee",
     "category": "LLM",
     "context_window": 1048576
   },
