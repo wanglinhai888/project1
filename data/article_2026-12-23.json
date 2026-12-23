@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：新模型上线与价格变动一览",
+  "meta_description": "今日AI大模型价格变动日报，包括新模型上线、价格调整等信息，覆盖Anthropic、Google、AWS、OpenAI等主要厂商。",
+  "keywords": "AI大模型, 价格变动, 新模型上线, OpenAI, Google, AWS, 价格调整",
+  "article": "# AI 大模型价格日报：新模型上线与价格变动一览\n\n## 今日核心结论\n今日AI大模型市场动态活跃，既有新模型上线，也有价格调整。以下是详细情况：\n\n## 新模型上线\n- [Anthropic claude-opus-5.6](https://www.anthropic.com/pricing)：新模型上线\n- [Anthropic claude-sonnet-5.6](https://www.anthropic.com/pricing)：新模型上线\n- [Google gemini-nano-banana-3](https://ai.google.dev/pricing)：新模型上线\n\n## 价格调整\n- [DeepSeek deepseek-v4.1-flash-1214](https://api-docs.deepseek.com/quick_start/pricing)：价格下调，输入价 $0.04 → $0.04，输出价 $0.20 → $0.15\n- [~Z-Ai glm-flash-latest](https://z.ai/) 和 [Z.ai glm-5.3-flash](https://z.ai/)：价格下调，输入价 $0.11 → $0.07，输出价 $0.60 → $0.25\n- [OpenAI gpt-5.6-sol](https://openai.com/api/pricing/)：价格上涨，输入价 $5.00 → $5.50，输出价 $30.00 → $33.00\n- [Alibaba qwen3.5-35b-a3b](https://help.aliyun.com/zh/model-studio/models)：价格上涨，输入价 $0.07 → $0.15，输出价 $0.75 → $1.00\n- [Alibaba qwen3-next-80b-a3b-instruct](https://help.aliyun.com/zh/model-studio/models)：价格下调，输入价 $0.10 → $0.09，输出价 $1.10 → $1.10\n\n## 行业观察\nAI大模型市场持续发展，新模型的推出和价格的调整反映了技术的进步和市场竞争的加剧。\n\n## FAQ\n- **今日哪些模型降价**？\n  - DeepSeek deepseek-v4.1-flash-1214，~Z-Ai glm-flash-latest，Z.ai glm-5.3-flash，Alibaba qwen3-next-80b-a3b-instruct\n- **新上线了哪些模型**？\n  - Anthropic claude-opus-5.6，Anthropic claude-sonnet-5.6，Google gemini-nano-banana-3\n- **数据来源与更新频率**？\n  - 数据来源于Codenav，每日更新\n- **OpenAI GPT-5价格调整了吗**？\n  - 是的，OpenAI GPT-5.6-sol价格上涨，输入价 $5.00 → $5.50，输出价 $30.00 → $33.00\n- **AWS Bedrock价格调整了吗**？\n  - 是的，AWS ergo-1.0价格上涨，输入价 $0.45 → $0.45，输出价 $1.35 → $1.36",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "DeepSeek deepseek-v4.1-flash-1214，~Z-Ai glm-flash-latest，Z.ai glm-5.3-flash，Alibaba qwen3-next-80b-a3b-instruct"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "Anthropic claude-opus-5.6，Anthropic claude-sonnet-5.6，Google gemini-nano-banana-3"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于Codenav，每日更新"
+    },
+    {
+      "q": "OpenAI GPT-5价格调整了吗？",
+      "a": "是的，OpenAI GPT-5.6-sol价格上涨，输入价 $5.00 → $5.50，输出价 $30.00 → $33.00"
+    },
+    {
+      "q": "AWS Bedrock价格调整了吗？",
+      "a": "是的，AWS ergo-1.0价格上涨，输入价 $0.45 → $0.45，输出价 $1.35 → $1.36"
+    }
+  ],
+  "date": "2026-12-23",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
