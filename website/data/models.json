@@ -1,5 +1,11 @@
 [
   {
+    "provider": "Tencent",
+    "model": "hy4.1-flash",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "OpenAI",
     "model": "gpt-6.2-cyber",
     "category": "LLM",
@@ -88,6 +94,12 @@
     "model": "juice-1",
     "category": "LLM",
     "context_window": 32000
+  },
+  {
+    "provider": "Scaledown",
+    "model": "toolcall-fast",
+    "category": "LLM",
+    "context_window": 100000
   },
   {
     "provider": "DeepSeek",
