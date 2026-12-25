@@ -1213,12 +1213,6 @@
   },
   {
     "provider": "Thinkingmachines",
-    "model": "inkling-small",
-    "category": "LLM",
-    "context_window": 524288
-  },
-  {
-    "provider": "Thinkingmachines",
     "model": "inkling-small:batch",
     "category": "LLM",
     "context_window": 524288

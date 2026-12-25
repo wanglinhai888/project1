@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型价格调整，关注最新动态",
+  "meta_description": "今日AI大模型价格变动汇总，部分模型价格下调，部分模型价格上调，关注最新动态。",
+  "keywords": "AI大模型, 价格变动, 降价, 涨价, DeepSeek, AWS, Z.ai, Kimi, Google, Meta-Llama",
+  "article": "# AI 大模型价格日报\n\n## 涨价模型\n\n- **Z.ai glm-5.3**: 输入价从 $0.08 上涨至 $0.45，输出价从 $1.55 上涨至 $2.00。[官网](https://z.ai/)\n- **Kimi kimi-k3:tee**: 输入价从 $1.85 上涨至 $2.30，输出价从 $9.50 上涨至 $12.00。[官网](https://platform.moonshot.cn/)\n- **Moonshotai kimi-latest:tee**: 输入价从 $1.85 上涨至 $2.30，输出价从 $9.50 上涨至 $12.00。[官网](https://platform.moonshot.cn/)\n\n## 降价模型\n\n- **DeepSeek deepseek-v4.1-flash-1214**: 输入价从 $0.02 降至 $0.01，输出价从 $0.10 降至 $0.12。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **DeepSeek deepseek-v4.1-flash-1214:batch**: 输入价从 $0.04 降至 $0.03，输出价从 $0.13 降至 $0.15。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **DeepSeek deepseek-v4.1-flash-1214:tee**: 输入价从 $0.55 降至 $0.21，输出价从 $1.40 降至 $1.10。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **AWS ergo-1.0:batch**: 输入价从 $0.48 降至 $0.50，输出价从 $1.47 降至 $1.37。[官网](https://aws.amazon.com/bedrock/pricing/)\n- **~Deepseek deepseek-flash-latest**: 输入价从 $0.02 降至 $0.01，输出价从 $0.10 降至 $0.12。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **~Deepseek deepseek-flash-latest:tee**: 输入价从 $0.55 降至 $0.21，输出价从 $1.40 降至 $1.10。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Google gemma-4-31b-it**: 输入价从 $0.20 降至 $0.07，输出价从 $0.40 降至 $0.12。[官网](https://ai.google.dev/pricing)\n- **Meta-Llama llama-3.1-8b-instruct**: 输入价从 $0.05 降至 $0.02，输出价从 $0.08 降至 $0.04。[官网](https://www.llama.com/)\n\n## 行业观察\n\n今日AI大模型市场出现了一些价格调整，部分模型价格上调，部分模型价格下调。这反映出AI大模型市场的竞争日益激烈，厂商们通过调整价格来吸引更多用户。\n\n## FAQ\n\n- **今日哪些模型降价**？今日DeepSeek、AWS、Google和Meta-Llama等多个模型的输入价和输出价都有所下调。\n- **今日哪些模型涨价**？今日Z.ai、Kimi和Moonshotai等多个模型的输入价和输出价都有所上调。\n- **新上线了哪些模型**？今日没有提及新上线的模型。\n- **数据来源与更新频率**？数据来源于Codenav，实时价格表可访问[这里](https://www.codenav.cn/prices.html)。\n- **价格调整的原因是什么**？价格调整可能是由于市场竞争、技术更新或其他商业策略。\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日DeepSeek、AWS、Google和Meta-Llama等多个模型的输入价和输出价都有所下调。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日Z.ai、Kimi和Moonshotai等多个模型的输入价和输出价都有所上调。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日没有提及新上线的模型。"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于Codenav，实时价格表可访问[这里](https://www.codenav.cn/prices.html)。"
+    },
+    {
+      "q": "价格调整的原因是什么？",
+      "a": "价格调整可能是由于市场竞争、技术更新或其他商业策略。"
+    }
+  ],
+  "date": "2026-12-25",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
