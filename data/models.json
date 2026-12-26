@@ -1,5 +1,11 @@
 [
   {
+    "provider": "Kimi",
+    "model": "kimi-k3.2-flash",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "Tencent",
     "model": "hy4.1-flash",
     "category": "LLM",
