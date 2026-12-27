@@ -12,6 +12,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "Tencent",
+    "model": "hy4.1-flash:tee",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "OpenAI",
     "model": "gpt-6.2-cyber",
     "category": "LLM",
@@ -1284,12 +1290,6 @@
     "context_window": 1048576
   },
   {
-    "provider": "Kimi",
-    "model": "kimi-k3:tee",
-    "category": "LLM",
-    "context_window": 1048576
-  },
-  {
     "provider": "Meta",
     "model": "muse-spark-1.1",
     "category": "LLM",
@@ -1598,12 +1598,6 @@
   {
     "provider": "~Moonshotai",
     "model": "kimi-latest",
-    "category": "LLM",
-    "context_window": 1048576
-  },
-  {
-    "provider": "~Moonshotai",
-    "model": "kimi-latest:tee",
     "category": "LLM",
     "context_window": 1048576
   },
@@ -1998,6 +1992,12 @@
     "context_window": 262144
   },
   {
+    "provider": "Alibaba",
+    "model": "qwen3-coder-next:tee",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
     "provider": "Kimi",
     "model": "kimi-k2.5",
     "category": "LLM",
@@ -2148,6 +2148,12 @@
     "context_window": 163840
   },
   {
+    "provider": "DeepSeek",
+    "model": "deepseek-v3.2:tee",
+    "category": "LLM",
+    "context_window": 163840
+  },
+  {
     "provider": "Anthropic",
     "model": "claude-opus-4.5",
     "category": "LLM",
@@ -2234,6 +2240,12 @@
   {
     "provider": "Alibaba",
     "model": "qwen3-vl-30b-a3b-instruct",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
+    "provider": "Alibaba",
+    "model": "qwen3-vl-30b-a3b-instruct:tee",
     "category": "LLM",
     "context_window": 262144
   },
@@ -2329,6 +2341,12 @@
   },
   {
     "provider": "OpenAI",
+    "model": "gpt-oss-120b:tee",
+    "category": "LLM",
+    "context_window": 131072
+  },
+  {
+    "provider": "OpenAI",
     "model": "gpt-oss-20b",
     "category": "LLM",
     "context_window": 131072
@@ -2372,6 +2390,12 @@
   {
     "provider": "Alibaba",
     "model": "qwen3-30b-a3b-instruct-2507",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
+    "provider": "Alibaba",
+    "model": "qwen3-30b-a3b-instruct-2507:tee",
     "category": "LLM",
     "context_window": 262144
   },
@@ -2726,6 +2750,12 @@
   {
     "provider": "Mistral",
     "model": "mistral-nemo",
+    "category": "LLM",
+    "context_window": 131072
+  },
+  {
+    "provider": "Mistral",
+    "model": "mistral-nemo:tee",
     "category": "LLM",
     "context_window": 131072
   },

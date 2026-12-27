@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：多款模型价格调整，新模型上线",
+  "meta_description": "今日AI大模型价格变动汇总，多款模型价格调整，包括降价、涨价和新模型上线，尽在本日报。",
+  "keywords": "AI大模型, 价格变动, 降价, 涨价, 新模型, Tencent, DeepSeek, Alibaba, Google, OpenAI",
+  "article": "# AI 大模型每日价格变化报告\n\n## 今日核心结论\n今日AI大模型市场动态活跃，多款模型价格调整，包括降价、涨价和新模型上线。\n\n## 涨价\n- **DeepSeek deepseek-v4.1-flash-1017**: 输入价从 $0.21 上涨至 $0.30，输出价从 $1.10 上涨至 $1.20。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Google gemma-3-27b-it**: 输入价保持 $0.08，输出价从 $0.16 上涨至 $0.45。[官网](https://ai.google.dev/pricing)\n\n## 降价\n- **DeepSeek deepseek-v4.1-flash-1214**: 输入价从 $0.21 降至 $0.20，输出价从 $1.10 降至 $1.05。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Moonshotai kimi-pro-latest**: 输入价从 $4.00 降至 $2.00，输出价从 $20.00 降至 $10.00。[官网](https://platform.moonshot.cn/)\n- **Kimi kimi-k3.1-pro**: 输入价从 $4.00 降至 $2.00，输出价从 $20.00 降至 $10.00。[官网](https://platform.moonshot.cn/)\n- **Alibaba qwen3.8-27b**: 输入价从 $0.06 降至 $0.04，输出价从 $1.96 降至 $2.30。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **Alibaba qwen3-30b-a3b-instruct-2507**: 输入价从 $0.10 降至 $0.09，输出价保持 $0.30。[官网](https://help.aliyun.com/zh/model-studio/models)\n\n## 新模型\n- **Tencent hy4.1-flash**: 新模型上线。[官网](https://cloud.tencent.com/product/hunyuan)\n- **Alibaba qwen3-coder-next**: 新模型上线。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **DeepSeek deepseek-v3.2**: 新模型上线。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Alibaba qwen3-vl-30b-a3b-instruct**: 新模型上线。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **OpenAI gpt-oss-120b**: 新模型上线。[官网](https://openai.com/api/pricing/)\n- **Alibaba qwen3-30b-a3b-instruct-2507**: 新模型上线。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **Mistral mistral-nemo**: 新模型上线。[官网](https://mistral.ai/products/pricing)\n\n## 行业观察\nAI大模型市场持续活跃，价格调整和新模型上线成为推动行业发展的关键因素。未来，随着技术的不断进步和应用场景的拓展，AI大模型市场有望迎来更多创新和变革。\n\n[查看实时价格表](https://www.codenav.cn/prices.html)",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日降价的模型包括DeepSeek deepseek-v4.1-flash-1214、Moonshotai kimi-pro-latest、Kimi kimi-k3.1-pro、Alibaba qwen3.8-27b和Alibaba qwen3-30b-a3b-instruct-2507。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日涨价的模型包括DeepSeek deepseek-v4.1-flash-1017和Google gemma-3-27b-it。"
+    },
+    {
+      "q": "今日有哪些新模型上线？",
+      "a": "今日新上线的模型包括Tencent hy4.1-flash、Alibaba qwen3-coder-next、DeepSeek deepseek-v3.2、Alibaba qwen3-vl-30b-a3b-instruct、OpenAI gpt-oss-120b、Alibaba qwen3-30b-a3b-instruct-2507和Mistral mistral-nemo。"
+    },
+    {
+      "q": "数据来源是什么？",
+      "a": "数据来源于Codenav网站，实时价格表可查看[这里](https://www.codenav.cn/prices.html)。"
+    },
+    {
+      "q": "数据更新频率是多少？",
+      "a": "数据更新频率为每日更新，确保用户获取最新的AI大模型价格信息。"
+    }
+  ],
+  "date": "2026-12-27",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
