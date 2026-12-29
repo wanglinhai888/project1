@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型价格调整，关注最新动态",
+  "meta_description": "今日AI大模型价格变动汇总，部分模型价格上调或下调，了解最新价格变动，关注AI大模型市场动态。",
+  "keywords": "AI大模型, 价格变动, 涨价, 降价, Meta, DeepSeek, Alibaba, InclusionAI, Google",
+  "article": "# AI 大模型每日价格变化报告\n\n## 今日核心结论\n今日AI大模型市场部分模型价格有所调整，以下为具体变动情况。\n\n## 涨价\n- **Meta muse-glimmer-1.5**：输入价从 $0.29 上涨至 $0.30，输出价保持 $1.20 不变。[官网](https://www.llama.com/)\n- **DeepSeek deepseek-v4.1-flash-1214:batch**：输入价从 $0.02 上涨至 $0.04，输出价保持 $0.14 不变。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Inclusionai ling-3.1-flash**：输入价从 $0.07 上涨至 $0.40，输出价从 $0.23 上涨至 $1.20。[官网](https://huggingface.co/inclusionAI)\n- **Google gemma-4-26b-a4b-it**：输入价保持 $0.06 不变，输出价从 $0.17 上涨至 $0.19。[官网](https://ai.google.dev/pricing)\n- **Google gemma-4-31b-it**：输入价从 $0.05 上涨至 $0.09，输出价从 $0.08 上涨至 $0.15。[官网](https://ai.google.dev/pricing)\n\n## 降价\n- **Alibaba qwen4-35b-a3b**：输入价从 $0.06 降至 $0.02，输出价从 $0.36 降至 $0.15。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **DeepSeek deepseek-v4.1-flash-1017**：输入价从 $0.10 降至 $0.04，输出价从 $0.29 降至 $0.30。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Alibaba qwen3-coder-30b-a3b-instruct**：输入价从 $0.15 降至 $0.07，输出价从 $0.60 降至 $0.28。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **Alibaba qwen3-235b-a22b-2507**：输入价从 $0.14 降至 $0.09，输出价从 $0.80 降至 $0.55。[官网](https://help.aliyun.com/zh/model-studio/models)\n\n## 行业观察\nAI大模型市场持续活跃，价格调整反映了市场竞争和技术发展的动态变化。关注价格变动，有助于了解市场趋势和模型性能的优化方向。\n\n[查看实时价格表](https://www.codenav.cn/prices.html)",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日Alibaba的qwen4-35b-a3b、DeepSeek的deepseek-v4.1-flash-1017、Alibaba的qwen3-coder-30b-a3b-instruct和qwen3-235b-a22b-2507模型进行了价格下调。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日Meta的muse-glimmer-1.5、DeepSeek的deepseek-v4.1-flash-1214:batch、Inclusionai的ling-3.1-flash、Google的gemma-4-26b-a4b-it和gemma-4-31b-it模型进行了价格上调。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日没有新上线的模型信息。"
+    },
+    {
+      "q": "数据来源与更新频率？",
+      "a": "数据来源于Codenav，实时更新。"
+    },
+    {
+      "q": "如何获取更多模型信息？",
+      "a": "请访问模型官网或实时价格表获取更多模型信息。"
+    }
+  ],
+  "date": "2026-12-29",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

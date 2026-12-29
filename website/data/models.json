@@ -1866,22 +1866,10 @@
     "context_window": 1050000
   },
   {
-    "provider": "Google",
-    "model": "gemini-3.1-flash-lite-preview",
-    "category": "LLM",
-    "context_window": 1048576
-  },
-  {
     "provider": "ByteDance Seed",
     "model": "seed-2.0-mini",
     "category": "LLM",
     "context_window": 262144
-  },
-  {
-    "provider": "Google",
-    "model": "gemini-3.1-flash-image-preview",
-    "category": "LLM",
-    "context_window": 65536
   },
   {
     "provider": "Alibaba",
@@ -2172,12 +2160,6 @@
     "context_window": 200000
   },
   {
-    "provider": "Google",
-    "model": "gemini-3-pro-image-preview",
-    "category": "LLM",
-    "context_window": 65536
-  },
-  {
     "provider": "OpenAI",
     "model": "gpt-5.1",
     "category": "LLM",
@@ -2370,12 +2352,6 @@
     "context_window": 200000
   },
   {
-    "provider": "Anthropic",
-    "model": "claude-opus-4.1:batch",
-    "category": "LLM",
-    "context_window": 200000
-  },
-  {
     "provider": "Mistral",
     "model": "codestral-2508",
     "category": "LLM",
@@ -2470,12 +2446,6 @@
     "model": "mistral-small-3.2-24b-instruct",
     "category": "LLM",
     "context_window": 131072
-  },
-  {
-    "provider": "Google",
-    "model": "gemini-2.5-pro-preview",
-    "category": "LLM",
-    "context_window": 1048576
   },
   {
     "provider": "DeepSeek",
