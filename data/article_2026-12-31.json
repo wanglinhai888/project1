@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型价格调整，关注最新变动",
+  "meta_description": "今日AI大模型价格变动汇总，包括降价和涨价模型，了解最新价格动态。",
+  "keywords": "AI大模型, 价格, 降价, 涨价, AWS, Alibaba, Google, DeepSeek",
+  "article": "# AI 大模型每日价格变化报告\n\n## 今日核心结论\n今日AI大模型市场部分模型价格有所调整，既有降价也有涨价情况，以下是具体详情。\n\n## 涨价模型\n- **DeepSeek deepseek-v4-pro**：输入价从 $0.89 上涨至 $1.30，输出价从 $1.51 上涨至 $2.60。[查看详情](https://api-docs.deepseek.com/quick_start/pricing)\n- **Google gemma-4-31b-it**：输入价从 $0.08 上涨至 $0.11，输出价从 $0.13 上涨至 $0.18。[查看详情](https://ai.google.dev/pricing)\n- **Alibaba qwen3-30b-a3b-instruct-2507**：输入价从 $0.09 上涨至 $0.10，输出价从 $0.30 上涨至 $0.32。[查看详情](https://help.aliyun.com/zh/model-studio/models)\n\n## 降价模型\n- **AWS ergo-1.0:batch**：输入价从 $0.47 降至 $0.46，输出价从 $1.37 降至 $1.34。[查看详情](https://aws.amazon.com/bedrock/pricing/)\n- **Alibaba qwen3.8-27b:batch**：输入价从 $0.16 降至 $0.12，输出价从 $2.00 降至 $1.50。[查看详情](https://help.aliyun.com/zh/model-studio/models)\n- **Google gemma-4-26b-a4b-it**：输入价从 $0.06 降至 $0.03，输出价从 $0.19 降至 $0.12。[查看详情](https://ai.google.dev/pricing/)\n- **Google gemma-3-4b-it**：输入价从 $0.05 降至 $0.04，输出价从 $0.10 降至 $0.05。[查看详情](https://ai.google.dev/pricing/)\n\n## 行业观察\nAI大模型市场持续活跃，价格调整反映了市场竞争和技术进步的双重影响。用户在选择模型时应关注价格和性能的平衡，同时关注厂商的官方定价页以获取最新信息。\n\n[查看实时价格表](https://www.codenav.cn/prices.html)",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日降价的模型包括AWS ergo-1.0:batch、Alibaba qwen3.8-27b:batch、Google gemma-4-26b-a4b-it和Google gemma-3-4b-it。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日涨价的模型包括DeepSeek deepseek-v4-pro、Google gemma-4-31b-it和Alibaba qwen3-30b-a3b-instruct-2507。"
+    },
+    {
+      "q": "新上线了哪些模型？",
+      "a": "今日没有新上线的模型信息。"
+    },
+    {
+      "q": "数据来源与更新频率是什么？",
+      "a": "数据来源于Codenav，实时价格表更新频率为每日。"
+    },
+    {
+      "q": "如何获取更多模型价格信息？",
+      "a": "可以通过访问模型厂商的官网或Codenav的实时价格表获取更多模型价格信息。"
+    }
+  ],
+  "date": "2026-12-31",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}
