@@ -1,0 +1,31 @@
+{
+  "title": "AI 大模型价格日报：部分模型降价，新模型上线",
+  "meta_description": "今日AI大模型价格变动汇总，部分模型降价，新模型上线，了解最新价格动态。",
+  "keywords": "AI大模型, 价格变动, 降价, 涨价, 新模型, Alibaba, AWS, Google, Meta",
+  "article": "# AI 大模型价格日报\n\n## 今日核心结论\n今日AI大模型市场部分模型价格出现调整，包括降价和新模型上线。\n\n## 涨价\n- **Reflection beam-1.0-501b-a23b**: 输入价从 $0.12 上涨至 $0.26，输出价从 $0.40 上涨至 $1.00。[官网](https://openrouter.ai/models/reflection/beam-1.0-501b-a23b)\n- **DeepSeek deepseek-v4.1-flash**: 输入价从 $0.05 上涨至 $0.13，输出价从 $0.24 上涨至 $0.59。[官网](https://api-docs.deepseek.com/quick_start/pricing)\n- **Meta-Llama llama-3.1-8b-instruct**: 输入价从 $0.02 上涨至 $0.05，输出价从 $0.04 上涨至 $0.08。[官网](https://www.llama.com/)\n\n## 降价\n- **Alibaba qwen4-35b-a3b**: 输入价从 $0.06 降至 $0.02，输出价从 $0.36 降至 $0.15。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **AWS ergo-1.0:batch**: 输入价从 $0.46 降至 $0.41，输出价从 $1.34 降至 $1.23。[官网](https://aws.amazon.com/bedrock/pricing/)\n- **~Z-Ai glm-latest:tee**: 输入价从 $1.80 降至 $1.40，输出价从 $5.75 降至 $4.40。[官网](https://z.ai/)\n- **Alibaba qwen3.6-27b**: 输入价从 $0.45 降至 $0.32。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **Google gemma-4-31b-it**: 输入价从 $0.11 降至 $0.08，输出价从 $0.18 降至 $0.13。[官网](https://ai.google.dev/pricing)\n- **Alibaba qwen3.5-27b**: 输入价从 $0.26 降至 $0.20，输出价从 $2.60 降至 $1.56。[官网](https://help.aliyun.com/zh/model-studio/models)\n- **Google gemma-4-26b-a4b-it**: 输入价从 $0.03 降至 $0.05，输出价从 $0.12 降至 $0.22。[官网](https://ai.google.dev/pricing)\n\n## 新模型\n- **Z.ai glm-5.4:tee**: 新模型上线。[官网](https://z.ai/)\n\n## 行业观察\nAI大模型市场持续活跃，价格调整和新模型上线成为行业常态，用户可根据自身需求选择合适的模型。\n\n",
+  "faq": [
+    {
+      "q": "今日哪些模型降价？",
+      "a": "今日降价的模型包括Alibaba qwen4-35b-a3b、AWS ergo-1.0:batch、~Z-Ai glm-latest:tee、Alibaba qwen3.6-27b、Google gemma-4-31b-it、Alibaba qwen3.5-27b、Google gemma-4-26b-a4b-it等。"
+    },
+    {
+      "q": "今日哪些模型涨价？",
+      "a": "今日涨价的模型包括Reflection beam-1.0-501b-a23b、DeepSeek deepseek-v4.1-flash、Meta-Llama llama-3.1-8b-instruct。"
+    },
+    {
+      "q": "今日新上线了哪些模型？",
+      "a": "今日新上线了Z.ai glm-5.4:tee模型。"
+    },
+    {
+      "q": "数据来源是什么？",
+      "a": "数据来源于[CodeNav](https://www.codenav.cn)的实时价格表。"
+    },
+    {
+      "q": "数据更新频率是多少？",
+      "a": "数据更新频率为每日更新。"
+    }
+  ],
+  "date": "2027-01-01",
+  "provider": "zhipu",
+  "model": "glm-4-flash"
+}

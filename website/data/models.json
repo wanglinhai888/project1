@@ -198,6 +198,12 @@
     "context_window": 1048576
   },
   {
+    "provider": "Z.ai",
+    "model": "glm-5.4:tee",
+    "category": "LLM",
+    "context_window": 262144
+  },
+  {
     "provider": "AWS",
     "model": "ergo-1.0",
     "category": "LLM",
@@ -1089,7 +1095,7 @@
     "provider": "~Z-Ai",
     "model": "glm-latest:tee",
     "category": "LLM",
-    "context_window": 1048576
+    "context_window": 262144
   },
   {
     "provider": "Tencent",
@@ -2352,18 +2358,6 @@
     "context_window": 200000
   },
   {
-    "provider": "Mistral",
-    "model": "codestral-2508",
-    "category": "LLM",
-    "context_window": 256000
-  },
-  {
-    "provider": "Mistral",
-    "model": "codestral-2508:batch",
-    "category": "LLM",
-    "context_window": 256000
-  },
-  {
     "provider": "Alibaba",
     "model": "qwen3-coder-30b-a3b-instruct",
     "category": "LLM",
@@ -2614,12 +2608,6 @@
     "model": "sonar",
     "category": "LLM",
     "context_window": 127072
-  },
-  {
-    "provider": "Microsoft",
-    "model": "phi-4",
-    "category": "LLM",
-    "context_window": 16384
   },
   {
     "provider": "DeepSeek",
