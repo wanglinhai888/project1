@@ -1,5 +1,11 @@
 [
   {
+    "provider": "River",
+    "model": "river-1-base",
+    "category": "LLM",
+    "context_window": 1048576
+  },
+  {
     "provider": "Kimi",
     "model": "kimi-k3.2-flash",
     "category": "LLM",
